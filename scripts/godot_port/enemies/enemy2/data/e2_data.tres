@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DEnemyEntity" format=3 uid="uid://uiobalg36di5"]
+
+[ext_resource type="Script" uid="uid://bjndua5p7lc6t" path="res://scripts/godot_port/enemies/data/d_enemy_entity.gd" id="1_420h5"]
+
+[resource]
+script = ExtResource("1_420h5")
+metadata/_custom_type_script = "uid://bjndua5p7lc6t"

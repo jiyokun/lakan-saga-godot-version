@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://cg0gr7xmysfra"]
+
+[ext_resource type="Script" uid="uid://cyhavqxcs42s2" path="res://scripts/godot_port/enemies/enemy3/enemy3.gd" id="1_vdgb3"]
+[ext_resource type="Resource" uid="uid://dc5xoudqoff5j" path="res://scripts/godot_port/enemies/enemy3/data/e3_idle_data.tres" id="2_nbt8l"]
+[ext_resource type="Resource" uid="uid://bv2gsw2uncuni" path="res://scripts/godot_port/enemies/enemy3/data/e3_move_data.tres" id="3_5ex2v"]
+[ext_resource type="Resource" uid="uid://cs7sh73hy5gy4" path="res://scripts/godot_port/enemies/enemy3/data/e3_player_detected_data.tres" id="4_m725l"]
+[ext_resource type="Resource" uid="uid://dh163q16noexl" path="res://scripts/godot_port/enemies/enemy3/data/e3_look_for_player_data.tres" id="5_0wf43"]
+[ext_resource type="Resource" uid="uid://415mbekpnlb7" path="res://scripts/godot_port/enemies/enemy3/data/e3_melee_attack_data.tres" id="6_5ex2v"]
+[ext_resource type="Resource" uid="uid://bxvbxuhv4yo1m" path="res://scripts/godot_port/enemies/enemy3/data/e3_ranged_attack_data.tres" id="7_m725l"]
+[ext_resource type="Resource" uid="uid://cbhi8rsfvjbd2" path="res://scripts/godot_port/enemies/enemy3/data/e3_data.tres" id="8_5ex2v"]
+[ext_resource type="Texture2D" uid="uid://b868rguo3w0s" path="res://images/Manananggal_Sprites/Manananggal_Move_01.png" id="9_5ex2v"]
+[ext_resource type="Texture2D" uid="uid://mlbm4k35m3cx" path="res://images/Manananggal_Sprites/Manananggal_Die_01.png" id="10_m725l"]
+[ext_resource type="Texture2D" uid="uid://dbvq3xf7u1xjk" path="res://images/Manananggal_Sprites/Manananggal_Die_02.png" id="11_0wf43"]
+[ext_resource type="Texture2D" uid="uid://kfo5x21gsjnh" path="res://images/Manananggal_Sprites/Manananggal_Die_03.png" id="12_g1t4e"]
+[ext_resource type="Texture2D" uid="uid://buikrygj737vi" path="res://images/Manananggal_Sprites/Manananggal_Die_04.png" id="13_3mcw4"]
+[ext_resource type="Texture2D" uid="uid://bh234hy7ybhl4" path="res://images/Manananggal_Sprites/Manananggal_Die_05.png" id="14_bnjxx"]
+[ext_resource type="Texture2D" uid="uid://cquq33taxdp4p" path="res://images/Manananggal_Sprites/Manananggal_Die_06.png" id="15_q2e06"]
+[ext_resource type="Texture2D" uid="uid://cl0f6mdcejkq5" path="res://images/Manananggal_Sprites/Manananggal_Die_07.png" id="16_l3cm6"]
+[ext_resource type="Texture2D" uid="uid://dr8llefd8g5gv" path="res://images/Manananggal_Sprites/Manananggal_Die_08.png" id="17_7316l"]
+[ext_resource type="Texture2D" uid="uid://bo541hhlmymvh" path="res://images/Manananggal_Sprites/Manananggal_Die_09.png" id="18_0yt42"]
+[ext_resource type="Texture2D" uid="uid://bnbsjxawcmsl7" path="res://images/Manananggal_Sprites/Manananggal_Die_10.png" id="19_3tltb"]
+[ext_resource type="Texture2D" uid="uid://bwldh66ov30lf" path="res://images/Manananggal_Sprites/Manananggal_Move_02.png" id="27_afsmt"]
+[ext_resource type="Texture2D" uid="uid://cq0bb1buw0ker" path="res://images/Manananggal_Sprites/Manananggal_Move_03.png" id="28_vnedv"]
+[ext_resource type="Texture2D" uid="uid://c53wsa6kyqfa8" path="res://images/Manananggal_Sprites/Manananggal_Move_04.png" id="29_n5cag"]
+[ext_resource type="Texture2D" uid="uid://bk8qsww3x7ac8" path="res://images/Manananggal_Sprites/Manananggal_Idle_01.png" id="29_vnedv"]
+[ext_resource type="Texture2D" uid="uid://bkhf8puotjqmd" path="res://images/Manananggal_Sprites/Manananggal_Move_05.png" id="30_dqnji"]
+[ext_resource type="Texture2D" uid="uid://bvtk3mtldbo8h" path="res://images/Manananggal_Sprites/Manananggal_Idle_02.png" id="30_n5cag"]
+[ext_resource type="Texture2D" uid="uid://hvkg5eemtm5a" path="res://images/Manananggal_Sprites/Manananggal_Idle_03.png" id="31_dqnji"]
+[ext_resource type="Texture2D" uid="uid://qa2m2ymkelpg" path="res://images/Manananggal_Sprites/Manananggal_Move_06.png" id="31_pdh53"]
+[ext_resource type="Texture2D" uid="uid://8nat2moxplgd" path="res://images/Manananggal_Sprites/Manananggal_Idle_04.png" id="32_pdh53"]
+[ext_resource type="Texture2D" uid="uid://d2lykkrgtf4ps" path="res://images/Manananggal_Sprites/Manananggal_Move_07.png" id="32_yoa08"]
+[ext_resource type="Texture2D" uid="uid://ca0nxe444rmd0" path="res://images/Manananggal_Sprites/Manananggal_PD_02.png" id="33_wx8j1"]
+[ext_resource type="Texture2D" uid="uid://btyccbwmgphut" path="res://images/Manananggal_Sprites/Manananggal_Idle_05.png" id="33_yoa08"]
+[ext_resource type="Texture2D" uid="uid://bcr8gaet60j2v" path="res://images/Manananggal_Sprites/Manananggal_Attack_01.png" id="34_3qn65"]
+[ext_resource type="Texture2D" uid="uid://bxp73l0xqx6m5" path="res://images/Manananggal_Sprites/Manananggal_Idle_06.png" id="34_wx8j1"]
+[ext_resource type="Texture2D" uid="uid://b12f6ylh3ahmq" path="res://images/Manananggal_Sprites/Manananggal_Idle_07.png" id="35_3qn65"]
+[ext_resource type="Texture2D" uid="uid://ctutvx171f3tr" path="res://images/Manananggal_Sprites/Manananggal_Attack_02.png" id="35_cbcer"]
+[ext_resource type="Script" uid="uid://dtjj2051cdn2r" path="res://scripts/godot_port/core/core.gd" id="46_3c7u4"]
+[ext_resource type="Script" uid="uid://ctx1p1h5sss73" path="res://scripts/godot_port/core_components/movement.gd" id="47_666y3"]
+[ext_resource type="Script" uid="uid://tb8a0nh83fbq" path="res://scripts/godot_port/core_components/stats.gd" id="48_f5ow2"]
+[ext_resource type="Script" uid="uid://beb4j6br4pdst" path="res://scripts/godot_port/core_components/combat.gd" id="49_fy48q"]
+[ext_resource type="Script" uid="uid://bwh5kmq3das20" path="res://scripts/godot_port/core_components/collision_senses.gd" id="50_6h8gx"]
+[ext_resource type="Script" uid="uid://ci7bc4o711qgv" path="res://scripts/godot_port/core_components/death.gd" id="51_m5css"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w3f2j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_5ex2v")
+}],
+"loop": 1,
+"name": &"charge",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_m725l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0wf43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_g1t4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3mcw4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bnjxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_q2e06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_l3cm6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7316l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_0yt42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_3tltb")
+}],
+"loop": 0,
+"name": &"die",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_vnedv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_n5cag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_dqnji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_pdh53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_yoa08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_wx8j1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3qn65")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_vnedv")
+}],
+"loop": 1,
+"name": &"look_for_player",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_5ex2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_afsmt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_vnedv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_n5cag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_dqnji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_pdh53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_yoa08")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_wx8j1")
+}],
+"loop": 1,
+"name": &"player_detected",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_3qn65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_cbcer")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5ex2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_vnedv")
+}],
+"loop": 0,
+"name": &"ranged_attack",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w3f2j"]
+size = Vector2(118, 121)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0vvee"]
+size = Vector2(123, 81)
+
+[node name="Enemy3" type="CharacterBody2D" unique_id=413182862 node_paths=PackedStringArray("melee_attack_position", "ranged_attack_position", "player_check")]
+collision_layer = 4
+script = ExtResource("1_vdgb3")
+idle_state_data = ExtResource("2_nbt8l")
+move_state_data = ExtResource("3_5ex2v")
+player_detected_state_data = ExtResource("4_m725l")
+look_for_player_state_data = ExtResource("5_0wf43")
+melee_attack_state_data = ExtResource("6_5ex2v")
+ranged_attack_state_data = ExtResource("7_m725l")
+melee_attack_position = NodePath("MeleeAttackPosition")
+ranged_attack_position = NodePath("RangedAttackPosition")
+entity_data = ExtResource("8_5ex2v")
+player_check = NodePath("PlayerCheck")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1956860490]
+sprite_frames = SubResource("SpriteFrames_w3f2j")
+animation = &"ranged_attack"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=546765990]
+position = Vector2(-11, 50.5)
+shape = SubResource("RectangleShape2D_w3f2j")
+
+[node name="Core" type="Node" parent="." unique_id=103028445]
+script = ExtResource("46_3c7u4")
+
+[node name="Movement" type="Node" parent="Core" unique_id=1653601622 node_paths=PackedStringArray("facing_dependent_nodes")]
+script = ExtResource("47_666y3")
+sprite_drawn_facing_left = true
+facing_dependent_nodes = [NodePath("../../WallCheck"), NodePath("../../LedgeCheck"), NodePath("../../PlayerCheck"), NodePath("../../MeleeAttackPosition")]
+
+[node name="Stats" type="Node" parent="Core" unique_id=1290570297]
+script = ExtResource("48_f5ow2")
+
+[node name="Combat" type="Node" parent="Core" unique_id=2009126701]
+script = ExtResource("49_fy48q")
+blink_duration = 0.15
+
+[node name="CollisionSenses" type="Node" parent="Core" unique_id=1538654979 node_paths=PackedStringArray("wall_check", "ledge_check")]
+script = ExtResource("50_6h8gx")
+wall_check = NodePath("../../WallCheck")
+ledge_check = NodePath("../../LedgeCheck")
+
+[node name="Death" type="Node" parent="Core" unique_id=2008395028]
+script = ExtResource("51_m5css")
+
+[node name="WallCheck" type="Marker2D" parent="." unique_id=2016898764]
+position = Vector2(-77, 1)
+
+[node name="LedgeCheck" type="Marker2D" parent="." unique_id=57198687]
+position = Vector2(0, 105)
+
+[node name="PlayerCheck" type="Marker2D" parent="." unique_id=395931539]
+position = Vector2(-85, 0)
+
+[node name="MeleeAttackPosition" type="Marker2D" parent="." unique_id=1236276537]
+position = Vector2(-85, 0)
+
+[node name="RangedAttackPosition" type="Marker2D" parent="." unique_id=22014752]
+position = Vector2(-92, 26)
+
+[node name="ContactDamageArea" type="Area2D" parent="." unique_id=510803535]
+collision_layer = 4
+collision_mask = 2
+
+[node name="ContactDamageArea" type="CollisionShape2D" parent="ContactDamageArea" unique_id=486584604]
+position = Vector2(-13.5, 30.5)
+shape = SubResource("RectangleShape2D_0vvee")
+debug_color = Color(0.85727537, 0.26517946, 0.63909984, 0.41960785)

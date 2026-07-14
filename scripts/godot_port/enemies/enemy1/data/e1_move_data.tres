@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DEnemyMoveState" format=3 uid="uid://dhlb7oomukih8"]
+
+[ext_resource type="Script" uid="uid://b6eljbrlmpr15" path="res://scripts/godot_port/enemies/data/d_enemy_move_state.gd" id="1_ihqo5"]
+
+[resource]
+script = ExtResource("1_ihqo5")
+movement_speed = 300.0
+metadata/_custom_type_script = "uid://b6eljbrlmpr15"

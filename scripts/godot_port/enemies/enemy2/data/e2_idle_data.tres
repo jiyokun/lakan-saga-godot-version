@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DEnemyIdleState" format=3 uid="uid://bitl4q1fhq15o"]
+
+[ext_resource type="Script" uid="uid://bs3t7uu00rghh" path="res://scripts/godot_port/enemies/data/d_enemy_idle_state.gd" id="1_pht7e"]
+
+[resource]
+script = ExtResource("1_pht7e")
+metadata/_custom_type_script = "uid://bs3t7uu00rghh"

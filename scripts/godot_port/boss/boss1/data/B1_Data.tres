@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DBossEntity" format=3 uid="uid://dyt6g40dbdnsn"]
+
+[ext_resource type="Script" uid="uid://d16ownytylso" path="res://scripts/godot_port/boss/data/d_boss_entity.gd" id="1_e701l"]
+
+[resource]
+script = ExtResource("1_e701l")
+max_health = 100.0
+what_is_player = 2
+metadata/_custom_type_script = "uid://d16ownytylso"

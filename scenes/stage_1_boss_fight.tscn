@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://dxbc43s78l6hv"]
+
+[ext_resource type="PackedScene" uid="uid://beisqcvssbujs" path="res://scenes/sky_parallax_background.tscn" id="1_h0qjg"]
+[ext_resource type="Script" uid="uid://bl3k50ul7h5lh" path="res://scripts/ground.gd" id="2_e3ret"]
+[ext_resource type="Texture2D" uid="uid://cfss0bwib8p23" path="res://images/textures/tboli_texture6.png" id="3_05s7m"]
+[ext_resource type="PackedScene" uid="uid://bjah4jgggasxj" path="res://scenes/player.tscn" id="4_iqceg"]
+[ext_resource type="PackedScene" uid="uid://c708innt3qvwu" path="res://scenes/boss1.tscn" id="5_qaoxx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w3f2j"]
+size = Vector2(1154, 193)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cmi1n"]
+size = Vector2(89, 753)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_isyof"]
+size = Vector2(1314, 80)
+
+[node name="Base" type="Node2D" unique_id=1503308654]
+
+[node name="SkyParallaxBackground" parent="." unique_id=211936339 instance=ExtResource("1_h0qjg")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=112403261]
+position = Vector2(112, 290)
+script = ExtResource("2_e3ret")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1778617657]
+position = Vector2(334, 330.5)
+shape = SubResource("RectangleShape2D_w3f2j")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1848806570]
+position = Vector2(333, 330)
+texture = ExtResource("3_05s7m")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1126492149]
+position = Vector2(1264, 290)
+script = ExtResource("2_e3ret")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2043596049]
+position = Vector2(334, 330.5)
+shape = SubResource("RectangleShape2D_w3f2j")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=1178164858]
+position = Vector2(333, 330)
+texture = ExtResource("3_05s7m")
+
+[node name="Wall1" type="StaticBody2D" parent="." unique_id=789358088]
+position = Vector2(-122, 65)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall1" unique_id=568882271]
+position = Vector2(-30.5, 298.5)
+shape = SubResource("RectangleShape2D_cmi1n")
+
+[node name="Wall2" type="StaticBody2D" parent="." unique_id=1926697636]
+position = Vector2(2206, 60)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall2" unique_id=1001398337]
+position = Vector2(-34.5, 298.5)
+shape = SubResource("RectangleShape2D_cmi1n")
+
+[node name="Wall3" type="StaticBody2D" parent="." unique_id=840561636]
+position = Vector2(494, 50)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall3" unique_id=1149278513]
+position = Vector2(-35, -87)
+shape = SubResource("RectangleShape2D_isyof")
+
+[node name="Player" parent="." unique_id=1210299278 instance=ExtResource("4_iqceg")]
+position = Vector2(150, 338)
+
+[node name="Boss1_Sitan" parent="." unique_id=1275591581 instance=ExtResource("5_qaoxx")]
+position = Vector2(751, 355)

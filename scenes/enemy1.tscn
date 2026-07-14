@@ -1,0 +1,315 @@
+[gd_scene format=3 uid="uid://jhtaml4j3ako"]
+
+[ext_resource type="Texture2D" uid="uid://gwhqvf31x5gk" path="res://images/Aswang_Sprites/Aswang_Walk_01.png" id="1_miwoi"]
+[ext_resource type="Texture2D" uid="uid://bg8su5vgeq5og" path="res://images/Aswang_Sprites/Aswang_Idle_01.png" id="1_ncnv8"]
+[ext_resource type="Script" uid="uid://xtv4t4khe8gu" path="res://scripts/godot_port/enemies/enemy1/enemy1.gd" id="1_y6knt"]
+[ext_resource type="Texture2D" uid="uid://c3b47t8vb2dl6" path="res://images/Aswang_Sprites/Aswang_Walk_02.png" id="2_1kp4r"]
+[ext_resource type="Resource" uid="uid://ddi0s1058iemg" path="res://scripts/godot_port/enemies/enemy1/data/e1_idle_data.tres" id="2_3vxm3"]
+[ext_resource type="Resource" uid="uid://btgknsjx4k88u" path="res://scripts/godot_port/enemies/enemy1/data/e1_data.tres" id="2_aplsk"]
+[ext_resource type="Texture2D" uid="uid://cf4ppvmavjcs6" path="res://images/Aswang_Sprites/Aswang_Idle_02.png" id="2_ye30t"]
+[ext_resource type="Resource" uid="uid://dhlb7oomukih8" path="res://scripts/godot_port/enemies/enemy1/data/e1_move_data.tres" id="3_0vvee"]
+[ext_resource type="Texture2D" uid="uid://w1ykmkeg0jik" path="res://images/Aswang_Sprites/Aswang_Idle_03.png" id="3_6f6wx"]
+[ext_resource type="Texture2D" uid="uid://b8yeby7nokys0" path="res://images/Aswang_Sprites/Aswang_Attack_01.png" id="3_lg3un"]
+[ext_resource type="Texture2D" uid="uid://bpckb8a0w1ee3" path="res://images/Aswang_Sprites/Aswang_Walk_03.png" id="3_y6knt"]
+[ext_resource type="Texture2D" uid="uid://5so823w24hbb" path="res://images/Aswang_Sprites/Aswang_Walk_04.png" id="4_aplsk"]
+[ext_resource type="Resource" uid="uid://c2gbb02gc1vt5" path="res://scripts/godot_port/enemies/enemy1/data/e1_player_detected_data.tres" id="4_cgrwy"]
+[ext_resource type="Texture2D" uid="uid://c3n3dypntwg1e" path="res://images/Aswang_Sprites/Aswang_Idle_04.png" id="4_mu0b7"]
+[ext_resource type="Texture2D" uid="uid://b2mxe25tm4lf8" path="res://images/Aswang_Sprites/Aswang_Attack_02.png" id="4_upu0u"]
+[ext_resource type="Texture2D" uid="uid://dduplk5kvrpal" path="res://images/Aswang_Sprites/Aswang_Attack_03.png" id="5_bf1sm"]
+[ext_resource type="Resource" uid="uid://u7kmj1ub6syh" path="res://scripts/godot_port/enemies/enemy1/data/e1_charge_data.tres" id="5_bi11a"]
+[ext_resource type="Texture2D" uid="uid://0ejmoxoskv8g" path="res://images/Aswang_Sprites/Aswang_Walk_05.png" id="5_lph2w"]
+[ext_resource type="Texture2D" uid="uid://nh03yj0xvk4f" path="res://images/Aswang_Sprites/Aswang_Idle_05.png" id="5_tmbj3"]
+[ext_resource type="Resource" uid="uid://crf58x2hamjsv" path="res://scripts/godot_port/enemies/enemy1/data/e1_look_for_player_data.tres" id="6_1ioiy"]
+[ext_resource type="Texture2D" uid="uid://d3jlxqrd6ycfp" path="res://images/Aswang_Sprites/Aswang_Walk_06.png" id="6_1ubt3"]
+[ext_resource type="Texture2D" uid="uid://c13vo46s43xf" path="res://images/Aswang_Sprites/Aswang_Attack_04.png" id="6_4ybos"]
+[ext_resource type="Texture2D" uid="uid://co82dhercr0vn" path="res://images/Aswang_Sprites/Aswang_Idle_06.png" id="6_l0xj3"]
+[ext_resource type="Texture2D" uid="uid://1huosbou104b" path="res://images/Aswang_Sprites/Aswang_Attack_05.png" id="7_4n1ro"]
+[ext_resource type="Texture2D" uid="uid://c12sggcsot61f" path="res://images/Aswang_Sprites/Aswang_Walk_07.png" id="7_8rlnl"]
+[ext_resource type="Resource" uid="uid://chcat4vgfd6y7" path="res://scripts/godot_port/enemies/enemy1/data/e1_melee_attack_data.tres" id="7_gttrs"]
+[ext_resource type="Script" uid="uid://dtjj2051cdn2r" path="res://scripts/godot_port/core/core.gd" id="7_tmbj3"]
+[ext_resource type="Texture2D" uid="uid://b5dva3gmkfy3c" path="res://images/Aswang_Sprites/Aswang_Attack_06.png" id="8_2bxy5"]
+[ext_resource type="Texture2D" uid="uid://dxrnq5fxl6eqq" path="res://images/Aswang_Sprites/Aswang_Walk_08.png" id="8_hyvn2"]
+[ext_resource type="Script" uid="uid://ctx1p1h5sss73" path="res://scripts/godot_port/core_components/movement.gd" id="8_l0xj3"]
+[ext_resource type="Texture2D" uid="uid://ds1dl2q4uoe8a" path="res://images/Aswang_Sprites/Aswang_Attack_07.png" id="9_3vxm3"]
+[ext_resource type="Script" uid="uid://tb8a0nh83fbq" path="res://scripts/godot_port/core_components/stats.gd" id="9_6rrpu"]
+[ext_resource type="Texture2D" uid="uid://duwscxidth0w3" path="res://images/Aswang_Sprites/Aswang_Die_01.png" id="9_nvx7r"]
+[ext_resource type="Texture2D" uid="uid://c8y10hi0acnac" path="res://images/Aswang_Sprites/Aswang_Attack_08.png" id="10_0vvee"]
+[ext_resource type="Texture2D" uid="uid://cr6pc0e252urh" path="res://images/Aswang_Sprites/Aswang_Die_02.png" id="10_r80rm"]
+[ext_resource type="Script" uid="uid://beb4j6br4pdst" path="res://scripts/godot_port/core_components/combat.gd" id="10_u5km1"]
+[ext_resource type="Texture2D" uid="uid://b36yj24fan1i0" path="res://images/Aswang_Sprites/Aswang_Attack_09.png" id="11_cgrwy"]
+[ext_resource type="Texture2D" uid="uid://266qrpomh15u" path="res://images/Aswang_Sprites/Aswang_Die_03.png" id="11_dxpcl"]
+[ext_resource type="Script" uid="uid://bwh5kmq3das20" path="res://scripts/godot_port/core_components/collision_senses.gd" id="11_l0xj3"]
+[ext_resource type="Script" uid="uid://ci7bc4o711qgv" path="res://scripts/godot_port/core_components/death.gd" id="12_6rrpu"]
+[ext_resource type="Texture2D" uid="uid://cpysgw6ju4y38" path="res://images/Aswang_Sprites/Aswang_Die_04.png" id="12_lg3un"]
+[ext_resource type="Texture2D" uid="uid://dd0meqmouh6ri" path="res://images/Aswang_Sprites/Aswang_Die_05.png" id="13_upu0u"]
+[ext_resource type="Texture2D" uid="uid://butjm8os0l41b" path="res://images/Aswang_Sprites/Aswang_Die_06.png" id="14_bf1sm"]
+[ext_resource type="Texture2D" uid="uid://dnd1p120obr0" path="res://images/Aswang_Sprites/Aswang_Die_07.png" id="15_4ybos"]
+[ext_resource type="Texture2D" uid="uid://diokc5g427ii6" path="res://images/Aswang_Sprites/Aswang_Die_08.png" id="16_4n1ro"]
+[ext_resource type="Texture2D" uid="uid://8sn7bwb0yv11" path="res://images/Aswang_Sprites/Aswang_Die_09.png" id="17_2bxy5"]
+[ext_resource type="Texture2D" uid="uid://dy5n6sqhsoin4" path="res://images/Aswang_Sprites/Aswang_Die_10.png" id="18_3vxm3"]
+[ext_resource type="Texture2D" uid="uid://bp2vchluflj13" path="res://images/Aswang_Sprites/Aswang_Die_11.png" id="19_0vvee"]
+[ext_resource type="Texture2D" uid="uid://bgpt7mx1c40of" path="res://images/Aswang_Sprites/Aswang_Die_12.png" id="20_cgrwy"]
+[ext_resource type="Texture2D" uid="uid://mlju1br4ua81" path="res://images/Aswang_Sprites/Aswang_PD_01.png" id="27_bi11a"]
+[ext_resource type="Texture2D" uid="uid://d1kopixcuegyq" path="res://images/Aswang_Sprites/Aswang_PD_02.png" id="28_1ioiy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w3f2j"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_miwoi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1kp4r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y6knt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_aplsk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lph2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1ubt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8rlnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hyvn2")
+}],
+"loop": 1,
+"name": &"charge",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_nvx7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_r80rm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_dxpcl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lg3un")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_upu0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bf1sm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4ybos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_4n1ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_2bxy5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3vxm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_0vvee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_cgrwy")
+}],
+"loop": 0,
+"name": &"die",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ncnv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ye30t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6f6wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mu0b7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tmbj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l0xj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tmbj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mu0b7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6f6wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ye30t")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ncnv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_ncnv8")
+}],
+"loop": 1,
+"name": &"look_for_player",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_lg3un")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_upu0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bf1sm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4ybos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4n1ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2bxy5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3vxm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0vvee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_cgrwy")
+}],
+"loop": 0,
+"name": &"melee_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_miwoi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1kp4r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y6knt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_aplsk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lph2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1ubt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8rlnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hyvn2")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_bi11a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_1ioiy")
+}],
+"loop": 1,
+"name": &"player_detected",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w3f2j"]
+size = Vector2(61, 121)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0vvee"]
+size = Vector2(93, 121)
+
+[node name="Enemy1" type="CharacterBody2D" unique_id=413182862 node_paths=PackedStringArray("melee_attack_position", "player_check")]
+collision_layer = 4
+script = ExtResource("1_y6knt")
+idle_state_data = ExtResource("2_3vxm3")
+move_state_data = ExtResource("3_0vvee")
+player_detected_state_data = ExtResource("4_cgrwy")
+charge_state_data = ExtResource("5_bi11a")
+look_for_player_state_data = ExtResource("6_1ioiy")
+melee_attack_state_data = ExtResource("7_gttrs")
+melee_attack_position = NodePath("MeleeAttackPosition")
+entity_data = ExtResource("2_aplsk")
+player_check = NodePath("PlayerCheck")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1956860490]
+sprite_frames = SubResource("SpriteFrames_w3f2j")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=546765990]
+position = Vector2(17.5, 50.5)
+shape = SubResource("RectangleShape2D_w3f2j")
+
+[node name="Core" type="Node" parent="." unique_id=103028445]
+script = ExtResource("7_tmbj3")
+
+[node name="Movement" type="Node" parent="Core" unique_id=1653601622 node_paths=PackedStringArray("facing_dependent_nodes")]
+script = ExtResource("8_l0xj3")
+sprite_drawn_facing_left = true
+facing_dependent_nodes = [NodePath("../../WallCheck"), NodePath("../../LedgeCheck"), NodePath("../../PlayerCheck"), NodePath("../../MeleeAttackPosition")]
+
+[node name="Stats" type="Node" parent="Core" unique_id=1290570297]
+script = ExtResource("9_6rrpu")
+
+[node name="Combat" type="Node" parent="Core" unique_id=2009126701]
+script = ExtResource("10_u5km1")
+blink_duration = 0.15
+
+[node name="CollisionSenses" type="Node" parent="Core" unique_id=1538654979 node_paths=PackedStringArray("wall_check", "ledge_check")]
+script = ExtResource("11_l0xj3")
+wall_check = NodePath("../../WallCheck")
+ledge_check = NodePath("../../LedgeCheck")
+
+[node name="Death" type="Node" parent="Core" unique_id=2008395028]
+script = ExtResource("12_6rrpu")
+
+[node name="WallCheck" type="Marker2D" parent="." unique_id=2016898764]
+position = Vector2(-67, 1)
+
+[node name="LedgeCheck" type="Marker2D" parent="." unique_id=57198687]
+position = Vector2(0, 105)
+
+[node name="PlayerCheck" type="Marker2D" parent="." unique_id=395931539]
+position = Vector2(-15, 0)
+
+[node name="MeleeAttackPosition" type="Marker2D" parent="." unique_id=1236276537]
+position = Vector2(-55, 0)
+
+[node name="ContactDamageArea" type="Area2D" parent="." unique_id=510803535]
+collision_layer = 4
+collision_mask = 2
+
+[node name="ContactDamageArea" type="CollisionShape2D" parent="ContactDamageArea" unique_id=486584604]
+position = Vector2(1.5, 50.5)
+shape = SubResource("RectangleShape2D_0vvee")
+debug_color = Color(0.85727537, 0.26517946, 0.63909984, 0.41960785)

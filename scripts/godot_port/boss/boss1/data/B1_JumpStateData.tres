@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DBossJumpState" format=3 uid="uid://bwpjiai6vuxoo"]
+
+[ext_resource type="Script" uid="uid://c0xc2oa817jkf" path="res://scripts/godot_port/boss/data/d_boss_jump_state.gd" id="1_r0ywb"]
+
+[resource]
+script = ExtResource("1_r0ywb")
+metadata/_custom_type_script = "uid://c0xc2oa817jkf"

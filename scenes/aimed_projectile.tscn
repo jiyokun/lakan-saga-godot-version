@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://c4luh8n1vlreq"]
+
+[ext_resource type="Script" uid="uid://gs3qtfqlwsgu" path="res://scripts/aimed_projectile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cvhsmpieerfb8" path="res://images/projectiles/BakunawaMoon.png" id="2_a40fw"]
+[ext_resource type="Texture2D" uid="uid://bu2nm0ctlyhd2" path="res://images/Effects/MagicSpiritBall_explosion_01.png" id="3_db4bh"]
+[ext_resource type="Texture2D" uid="uid://baev4hbbwmmro" path="res://images/Effects/MagicSpiritBall_explosion_02.png" id="4_r765e"]
+[ext_resource type="Texture2D" uid="uid://csmcq0jew48l4" path="res://images/Effects/MagicSpiritBall_explosion_03.png" id="5_d1xsg"]
+[ext_resource type="Texture2D" uid="uid://dtm34ljbxw4yv" path="res://images/Effects/MagicSpiritBall_explosion_04.png" id="6_i3ig3"]
+[ext_resource type="Texture2D" uid="uid://dthfgjue2ds08" path="res://images/Effects/MagicSpiritBall_explosion_05.png" id="7_1xbkd"]
+[ext_resource type="Texture2D" uid="uid://c0pd0sguwulxk" path="res://images/Effects/MagicSpiritBall_explosion_06.png" id="8_6nj6h"]
+[ext_resource type="Texture2D" uid="uid://bff0gbnjmsuis" path="res://images/Effects/MagicSpiritBall_explosion_07.png" id="9_nxu4w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_homing1"]
+radius = 42.296574
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_juv2x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_a40fw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_db4bh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_r765e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d1xsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i3ig3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1xbkd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6nj6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nxu4w")
+}],
+"loop": 0,
+"name": &"explode",
+"speed": 12.0
+}]
+
+[node name="AimedProjectile" type="Area2D" unique_id=72913953]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1496070527]
+shape = SubResource("CircleShape2D_homing1")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=899715070]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1723691376]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_juv2x")

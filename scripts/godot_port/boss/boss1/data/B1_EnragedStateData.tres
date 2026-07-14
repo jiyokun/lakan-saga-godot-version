@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DBossEnragedState" format=3 uid="uid://hj2qab4w1s7l"]
+
+[ext_resource type="Script" uid="uid://dn0yrwlgvnl5l" path="res://scripts/godot_port/boss/data/d_boss_enraged_state.gd" id="1_2qiy3"]
+
+[resource]
+script = ExtResource("1_2qiy3")
+metadata/_custom_type_script = "uid://dn0yrwlgvnl5l"

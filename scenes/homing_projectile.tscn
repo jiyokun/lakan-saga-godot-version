@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c314mmkjyypa3"]
+
+[ext_resource type="Script" uid="uid://cf7tqkk8w6x5m" path="res://scripts/godot_port/boss/projectile/homing_projectile.gd" id="1_gpqse"]
+[ext_resource type="Texture2D" uid="uid://bu2nm0ctlyhd2" path="res://images/Effects/MagicSpiritBall_explosion_01.png" id="2_17pxm"]
+[ext_resource type="Texture2D" uid="uid://baev4hbbwmmro" path="res://images/Effects/MagicSpiritBall_explosion_02.png" id="3_psllu"]
+[ext_resource type="Texture2D" uid="uid://csmcq0jew48l4" path="res://images/Effects/MagicSpiritBall_explosion_03.png" id="4_v15ju"]
+[ext_resource type="Texture2D" uid="uid://dtm34ljbxw4yv" path="res://images/Effects/MagicSpiritBall_explosion_04.png" id="5_d7vmt"]
+[ext_resource type="Texture2D" uid="uid://dthfgjue2ds08" path="res://images/Effects/MagicSpiritBall_explosion_05.png" id="6_pm42w"]
+[ext_resource type="Texture2D" uid="uid://c0pd0sguwulxk" path="res://images/Effects/MagicSpiritBall_explosion_06.png" id="7_ktw86"]
+[ext_resource type="Texture2D" uid="uid://bff0gbnjmsuis" path="res://images/Effects/MagicSpiritBall_explosion_07.png" id="8_ybsoy"]
+[ext_resource type="Texture2D" uid="uid://cf3ojtsyir5rm" path="res://images/Effects/MagicSpiritBall_01.png" id="9_yrqf1"]
+[ext_resource type="Texture2D" uid="uid://bgowrm3ftjm1d" path="res://images/Effects/MagicSpiritBall_02.png" id="10_c3sce"]
+[ext_resource type="Texture2D" uid="uid://b1ub4rk8atn3m" path="res://images/Effects/MagicSpiritBall_03.png" id="11_jcjlo"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_homing1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2dvfe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_17pxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_psllu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v15ju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d7vmt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_pm42w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ktw86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ybsoy")
+}],
+"loop": 0,
+"name": &"explode",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_yrqf1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_c3sce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jcjlo")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="HomingProjectile" type="Area2D" unique_id=1752386256]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_gpqse")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=602717864]
+shape = SubResource("CircleShape2D_homing1")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1557029476]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=188008628]
+sprite_frames = SubResource("SpriteFrames_2dvfe")
+animation = &"idle"

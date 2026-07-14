@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://ck4ea8usx4jyr"]
+
+[ext_resource type="PackedScene" uid="uid://jhtaml4j3ako" path="res://scenes/enemy1.tscn" id="4_h5ip5"]
+[ext_resource type="Texture2D" uid="uid://cfss0bwib8p23" path="res://images/textures/tboli_texture6.png" id="9_ycryd"]
+[ext_resource type="Script" uid="uid://bl3k50ul7h5lh" path="res://scripts/ground.gd" id="18_isyof"]
+[ext_resource type="PackedScene" uid="uid://bjah4jgggasxj" path="res://scenes/player.tscn" id="26_lefm6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w3f2j"]
+size = Vector2(1154, 193)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cmi1n"]
+size = Vector2(89, 753)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_isyof"]
+size = Vector2(1314, 80)
+
+[node name="Base" type="Node2D" unique_id=1503308654]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=112403261]
+position = Vector2(112, 290)
+script = ExtResource("18_isyof")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1778617657]
+position = Vector2(334, 330.5)
+shape = SubResource("RectangleShape2D_w3f2j")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1848806570]
+position = Vector2(333, 330)
+texture = ExtResource("9_ycryd")
+
+[node name="Wall1" type="StaticBody2D" parent="." unique_id=789358088]
+position = Vector2(-122, 65)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall1" unique_id=568882271]
+position = Vector2(-30.5, 298.5)
+shape = SubResource("RectangleShape2D_cmi1n")
+
+[node name="Wall2" type="StaticBody2D" parent="." unique_id=1926697636]
+position = Vector2(1106, 60)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall2" unique_id=1001398337]
+position = Vector2(-34.5, 298.5)
+shape = SubResource("RectangleShape2D_cmi1n")
+
+[node name="Wall3" type="StaticBody2D" parent="." unique_id=840561636]
+position = Vector2(494, 50)
+
+[node name="WallCollision1" type="CollisionShape2D" parent="Wall3" unique_id=1149278513]
+position = Vector2(-35, -87)
+shape = SubResource("RectangleShape2D_isyof")
+
+[node name="Player" parent="." unique_id=1210299278 instance=ExtResource("26_lefm6")]
+position = Vector2(150, 407)
+
+[node name="Enemy1" parent="." unique_id=413182862 instance=ExtResource("4_h5ip5")]
+position = Vector2(766, 359)

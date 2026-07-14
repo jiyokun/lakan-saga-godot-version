@@ -1,0 +1,4121 @@
+{
+  "Spikes": [
+	{
+	  "x": 14,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 15,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 56,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 57,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 89,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 90,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 98,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 99,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 100,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 101,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 102,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 103,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 104,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 105,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 106,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 107,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 108,
+	  "y": 5,
+	  "tile_name": "spikes"
+	},
+	{
+	  "x": 109,
+	  "y": 5,
+	  "tile_name": "spikes"
+	}
+  ],
+  "BanaueRiceTerraces": [
+	{
+	  "x": 44,
+	  "y": 10,
+	  "tile_name": "banaueRT_71"
+	},
+	{
+	  "x": 45,
+	  "y": 10,
+	  "tile_name": "banaueRT_72"
+	},
+	{
+	  "x": 46,
+	  "y": 10,
+	  "tile_name": "banaueRT_73"
+	},
+	{
+	  "x": 47,
+	  "y": 10,
+	  "tile_name": "banaueRT_74"
+	},
+	{
+	  "x": 48,
+	  "y": 10,
+	  "tile_name": "banaueRT_75"
+	},
+	{
+	  "x": 49,
+	  "y": 10,
+	  "tile_name": "banaueRT_76"
+	},
+	{
+	  "x": 50,
+	  "y": 10,
+	  "tile_name": "banaueRT_77"
+	},
+	{
+	  "x": 51,
+	  "y": 10,
+	  "tile_name": "banaueRT_78"
+	},
+	{
+	  "x": 52,
+	  "y": 10,
+	  "tile_name": "banaueRT_79"
+	},
+	{
+	  "x": 53,
+	  "y": 10,
+	  "tile_name": "banaueRT_80"
+	},
+	{
+	  "x": 61,
+	  "y": 10,
+	  "tile_name": "banaueRT2_70"
+	},
+	{
+	  "x": 62,
+	  "y": 10,
+	  "tile_name": "banaueRT2_71"
+	},
+	{
+	  "x": 63,
+	  "y": 10,
+	  "tile_name": "banaueRT2_72"
+	},
+	{
+	  "x": 64,
+	  "y": 10,
+	  "tile_name": "banaueRT2_73"
+	},
+	{
+	  "x": 65,
+	  "y": 10,
+	  "tile_name": "banaueRT2_74"
+	},
+	{
+	  "x": 66,
+	  "y": 10,
+	  "tile_name": "banaueRT2_75"
+	},
+	{
+	  "x": 67,
+	  "y": 10,
+	  "tile_name": "banaueRT2_76"
+	},
+	{
+	  "x": 68,
+	  "y": 10,
+	  "tile_name": "banaueRT2_77"
+	},
+	{
+	  "x": 69,
+	  "y": 10,
+	  "tile_name": "banaueRT2_78"
+	},
+	{
+	  "x": 70,
+	  "y": 10,
+	  "tile_name": "banaueRT2_79"
+	},
+	{
+	  "x": 84,
+	  "y": 10,
+	  "tile_name": "banaueRT_71"
+	},
+	{
+	  "x": 85,
+	  "y": 10,
+	  "tile_name": "banaueRT_72"
+	},
+	{
+	  "x": 86,
+	  "y": 10,
+	  "tile_name": "banaueRT_73"
+	},
+	{
+	  "x": 87,
+	  "y": 10,
+	  "tile_name": "banaueRT_74"
+	},
+	{
+	  "x": 88,
+	  "y": 10,
+	  "tile_name": "banaueRT_75"
+	},
+	{
+	  "x": 89,
+	  "y": 10,
+	  "tile_name": "banaueRT_76"
+	},
+	{
+	  "x": 90,
+	  "y": 10,
+	  "tile_name": "banaueRT_77"
+	},
+	{
+	  "x": 91,
+	  "y": 10,
+	  "tile_name": "banaueRT_78"
+	},
+	{
+	  "x": 92,
+	  "y": 10,
+	  "tile_name": "banaueRT_79"
+	},
+	{
+	  "x": 93,
+	  "y": 10,
+	  "tile_name": "banaueRT_80"
+	},
+	{
+	  "x": 100,
+	  "y": 10,
+	  "tile_name": "banaueRT2_70"
+	},
+	{
+	  "x": 101,
+	  "y": 10,
+	  "tile_name": "banaueRT2_71"
+	},
+	{
+	  "x": 102,
+	  "y": 10,
+	  "tile_name": "banaueRT2_72"
+	},
+	{
+	  "x": 103,
+	  "y": 10,
+	  "tile_name": "banaueRT2_73"
+	},
+	{
+	  "x": 104,
+	  "y": 10,
+	  "tile_name": "banaueRT2_74"
+	},
+	{
+	  "x": 105,
+	  "y": 10,
+	  "tile_name": "banaueRT2_75"
+	},
+	{
+	  "x": 106,
+	  "y": 10,
+	  "tile_name": "banaueRT2_76"
+	},
+	{
+	  "x": 107,
+	  "y": 10,
+	  "tile_name": "banaueRT2_77"
+	},
+	{
+	  "x": 108,
+	  "y": 10,
+	  "tile_name": "banaueRT2_78"
+	},
+	{
+	  "x": 109,
+	  "y": 10,
+	  "tile_name": "banaueRT2_79"
+	},
+	{
+	  "x": 116,
+	  "y": 10,
+	  "tile_name": "banaueRT_71"
+	},
+	{
+	  "x": 117,
+	  "y": 10,
+	  "tile_name": "banaueRT_72"
+	},
+	{
+	  "x": 118,
+	  "y": 10,
+	  "tile_name": "banaueRT_73"
+	},
+	{
+	  "x": 119,
+	  "y": 10,
+	  "tile_name": "banaueRT_74"
+	},
+	{
+	  "x": 120,
+	  "y": 10,
+	  "tile_name": "banaueRT_75"
+	},
+	{
+	  "x": 121,
+	  "y": 10,
+	  "tile_name": "banaueRT_76"
+	},
+	{
+	  "x": 122,
+	  "y": 10,
+	  "tile_name": "banaueRT_77"
+	},
+	{
+	  "x": 123,
+	  "y": 10,
+	  "tile_name": "banaueRT_78"
+	},
+	{
+	  "x": 124,
+	  "y": 10,
+	  "tile_name": "banaueRT_79"
+	},
+	{
+	  "x": 125,
+	  "y": 10,
+	  "tile_name": "banaueRT_80"
+	},
+	{
+	  "x": 132,
+	  "y": 10,
+	  "tile_name": "banaueRT2_70"
+	},
+	{
+	  "x": 133,
+	  "y": 10,
+	  "tile_name": "banaueRT2_71"
+	},
+	{
+	  "x": 134,
+	  "y": 10,
+	  "tile_name": "banaueRT2_72"
+	},
+	{
+	  "x": 135,
+	  "y": 10,
+	  "tile_name": "banaueRT2_73"
+	},
+	{
+	  "x": 136,
+	  "y": 10,
+	  "tile_name": "banaueRT2_74"
+	},
+	{
+	  "x": 137,
+	  "y": 10,
+	  "tile_name": "banaueRT2_75"
+	},
+	{
+	  "x": 138,
+	  "y": 10,
+	  "tile_name": "banaueRT2_76"
+	},
+	{
+	  "x": 139,
+	  "y": 10,
+	  "tile_name": "banaueRT2_77"
+	},
+	{
+	  "x": 140,
+	  "y": 10,
+	  "tile_name": "banaueRT2_78"
+	},
+	{
+	  "x": 141,
+	  "y": 10,
+	  "tile_name": "banaueRT2_79"
+	},
+	{
+	  "x": 148,
+	  "y": 10,
+	  "tile_name": "banaueRT2_70"
+	},
+	{
+	  "x": 149,
+	  "y": 10,
+	  "tile_name": "banaueRT2_71"
+	},
+	{
+	  "x": 150,
+	  "y": 10,
+	  "tile_name": "banaueRT2_72"
+	},
+	{
+	  "x": 151,
+	  "y": 10,
+	  "tile_name": "banaueRT2_73"
+	},
+	{
+	  "x": 152,
+	  "y": 10,
+	  "tile_name": "banaueRT2_74"
+	},
+	{
+	  "x": 153,
+	  "y": 10,
+	  "tile_name": "banaueRT2_75"
+	},
+	{
+	  "x": 154,
+	  "y": 10,
+	  "tile_name": "banaueRT2_76"
+	},
+	{
+	  "x": 155,
+	  "y": 10,
+	  "tile_name": "banaueRT2_77"
+	},
+	{
+	  "x": 156,
+	  "y": 10,
+	  "tile_name": "banaueRT2_78"
+	},
+	{
+	  "x": 157,
+	  "y": 10,
+	  "tile_name": "banaueRT2_79"
+	},
+	{
+	  "x": 5,
+	  "y": 9,
+	  "tile_name": "banaueRT2_70"
+	},
+	{
+	  "x": 6,
+	  "y": 9,
+	  "tile_name": "banaueRT2_71"
+	},
+	{
+	  "x": 7,
+	  "y": 9,
+	  "tile_name": "banaueRT2_72"
+	},
+	{
+	  "x": 8,
+	  "y": 9,
+	  "tile_name": "banaueRT2_73"
+	},
+	{
+	  "x": 9,
+	  "y": 9,
+	  "tile_name": "banaueRT2_74"
+	},
+	{
+	  "x": 10,
+	  "y": 9,
+	  "tile_name": "banaueRT2_75"
+	},
+	{
+	  "x": 11,
+	  "y": 9,
+	  "tile_name": "banaueRT2_76"
+	},
+	{
+	  "x": 12,
+	  "y": 9,
+	  "tile_name": "banaueRT2_77"
+	},
+	{
+	  "x": 13,
+	  "y": 9,
+	  "tile_name": "banaueRT2_78"
+	},
+	{
+	  "x": 14,
+	  "y": 9,
+	  "tile_name": "banaueRT2_79"
+	},
+	{
+	  "x": 22,
+	  "y": 9,
+	  "tile_name": "banaueRT_71"
+	},
+	{
+	  "x": 23,
+	  "y": 9,
+	  "tile_name": "banaueRT_72"
+	},
+	{
+	  "x": 24,
+	  "y": 9,
+	  "tile_name": "banaueRT_73"
+	},
+	{
+	  "x": 25,
+	  "y": 9,
+	  "tile_name": "banaueRT_74"
+	},
+	{
+	  "x": 26,
+	  "y": 9,
+	  "tile_name": "banaueRT_75"
+	},
+	{
+	  "x": 27,
+	  "y": 9,
+	  "tile_name": "banaueRT_76"
+	},
+	{
+	  "x": 28,
+	  "y": 9,
+	  "tile_name": "banaueRT_77"
+	},
+	{
+	  "x": 29,
+	  "y": 9,
+	  "tile_name": "banaueRT_78"
+	},
+	{
+	  "x": 30,
+	  "y": 9,
+	  "tile_name": "banaueRT_79"
+	},
+	{
+	  "x": 31,
+	  "y": 9,
+	  "tile_name": "banaueRT_80"
+	},
+	{
+	  "x": 42,
+	  "y": 9,
+	  "tile_name": "banaueRT_58"
+	},
+	{
+	  "x": 43,
+	  "y": 9,
+	  "tile_name": "banaueRT_59"
+	},
+	{
+	  "x": 44,
+	  "y": 9,
+	  "tile_name": "banaueRT_60"
+	},
+	{
+	  "x": 45,
+	  "y": 9,
+	  "tile_name": "banaueRT_61"
+	},
+	{
+	  "x": 46,
+	  "y": 9,
+	  "tile_name": "banaueRT_62"
+	},
+	{
+	  "x": 47,
+	  "y": 9,
+	  "tile_name": "banaueRT_63"
+	},
+	{
+	  "x": 48,
+	  "y": 9,
+	  "tile_name": "banaueRT_64"
+	},
+	{
+	  "x": 49,
+	  "y": 9,
+	  "tile_name": "banaueRT_65"
+	},
+	{
+	  "x": 50,
+	  "y": 9,
+	  "tile_name": "banaueRT_66"
+	},
+	{
+	  "x": 51,
+	  "y": 9,
+	  "tile_name": "banaueRT_67"
+	},
+	{
+	  "x": 52,
+	  "y": 9,
+	  "tile_name": "banaueRT_68"
+	},
+	{
+	  "x": 53,
+	  "y": 9,
+	  "tile_name": "banaueRT_69"
+	},
+	{
+	  "x": 54,
+	  "y": 9,
+	  "tile_name": "banaueRT_70"
+	},
+	{
+	  "x": 60,
+	  "y": 9,
+	  "tile_name": "banaueRT2_57"
+	},
+	{
+	  "x": 61,
+	  "y": 9,
+	  "tile_name": "banaueRT2_58"
+	},
+	{
+	  "x": 62,
+	  "y": 9,
+	  "tile_name": "banaueRT2_59"
+	},
+	{
+	  "x": 63,
+	  "y": 9,
+	  "tile_name": "banaueRT2_60"
+	},
+	{
+	  "x": 64,
+	  "y": 9,
+	  "tile_name": "banaueRT2_61"
+	},
+	{
+	  "x": 65,
+	  "y": 9,
+	  "tile_name": "banaueRT2_62"
+	},
+	{
+	  "x": 66,
+	  "y": 9,
+	  "tile_name": "banaueRT2_63"
+	},
+	{
+	  "x": 67,
+	  "y": 9,
+	  "tile_name": "banaueRT2_64"
+	},
+	{
+	  "x": 68,
+	  "y": 9,
+	  "tile_name": "banaueRT2_65"
+	},
+	{
+	  "x": 69,
+	  "y": 9,
+	  "tile_name": "banaueRT2_66"
+	},
+	{
+	  "x": 70,
+	  "y": 9,
+	  "tile_name": "banaueRT2_67"
+	},
+	{
+	  "x": 71,
+	  "y": 9,
+	  "tile_name": "banaueRT2_68"
+	},
+	{
+	  "x": 72,
+	  "y": 9,
+	  "tile_name": "banaueRT2_69"
+	},
+	{
+	  "x": 82,
+	  "y": 9,
+	  "tile_name": "banaueRT_58"
+	},
+	{
+	  "x": 83,
+	  "y": 9,
+	  "tile_name": "banaueRT_59"
+	},
+	{
+	  "x": 84,
+	  "y": 9,
+	  "tile_name": "banaueRT_60"
+	},
+	{
+	  "x": 85,
+	  "y": 9,
+	  "tile_name": "banaueRT_61"
+	},
+	{
+	  "x": 86,
+	  "y": 9,
+	  "tile_name": "banaueRT_62"
+	},
+	{
+	  "x": 87,
+	  "y": 9,
+	  "tile_name": "banaueRT_63"
+	},
+	{
+	  "x": 88,
+	  "y": 9,
+	  "tile_name": "banaueRT_64"
+	},
+	{
+	  "x": 89,
+	  "y": 9,
+	  "tile_name": "banaueRT_65"
+	},
+	{
+	  "x": 90,
+	  "y": 9,
+	  "tile_name": "banaueRT_66"
+	},
+	{
+	  "x": 91,
+	  "y": 9,
+	  "tile_name": "banaueRT_67"
+	},
+	{
+	  "x": 92,
+	  "y": 9,
+	  "tile_name": "banaueRT_68"
+	},
+	{
+	  "x": 93,
+	  "y": 9,
+	  "tile_name": "banaueRT_69"
+	},
+	{
+	  "x": 94,
+	  "y": 9,
+	  "tile_name": "banaueRT_70"
+	},
+	{
+	  "x": 99,
+	  "y": 9,
+	  "tile_name": "banaueRT2_57"
+	},
+	{
+	  "x": 100,
+	  "y": 9,
+	  "tile_name": "banaueRT2_58"
+	},
+	{
+	  "x": 101,
+	  "y": 9,
+	  "tile_name": "banaueRT2_59"
+	},
+	{
+	  "x": 102,
+	  "y": 9,
+	  "tile_name": "banaueRT2_60"
+	},
+	{
+	  "x": 103,
+	  "y": 9,
+	  "tile_name": "banaueRT2_61"
+	},
+	{
+	  "x": 104,
+	  "y": 9,
+	  "tile_name": "banaueRT2_62"
+	},
+	{
+	  "x": 105,
+	  "y": 9,
+	  "tile_name": "banaueRT2_63"
+	},
+	{
+	  "x": 106,
+	  "y": 9,
+	  "tile_name": "banaueRT2_64"
+	},
+	{
+	  "x": 107,
+	  "y": 9,
+	  "tile_name": "banaueRT2_65"
+	},
+	{
+	  "x": 108,
+	  "y": 9,
+	  "tile_name": "banaueRT2_66"
+	},
+	{
+	  "x": 109,
+	  "y": 9,
+	  "tile_name": "banaueRT2_67"
+	},
+	{
+	  "x": 110,
+	  "y": 9,
+	  "tile_name": "banaueRT2_68"
+	},
+	{
+	  "x": 111,
+	  "y": 9,
+	  "tile_name": "banaueRT2_69"
+	},
+	{
+	  "x": 114,
+	  "y": 9,
+	  "tile_name": "banaueRT_58"
+	},
+	{
+	  "x": 115,
+	  "y": 9,
+	  "tile_name": "banaueRT_59"
+	},
+	{
+	  "x": 116,
+	  "y": 9,
+	  "tile_name": "banaueRT_60"
+	},
+	{
+	  "x": 117,
+	  "y": 9,
+	  "tile_name": "banaueRT_61"
+	},
+	{
+	  "x": 118,
+	  "y": 9,
+	  "tile_name": "banaueRT_62"
+	},
+	{
+	  "x": 119,
+	  "y": 9,
+	  "tile_name": "banaueRT_63"
+	},
+	{
+	  "x": 120,
+	  "y": 9,
+	  "tile_name": "banaueRT_64"
+	},
+	{
+	  "x": 121,
+	  "y": 9,
+	  "tile_name": "banaueRT_65"
+	},
+	{
+	  "x": 122,
+	  "y": 9,
+	  "tile_name": "banaueRT_66"
+	},
+	{
+	  "x": 123,
+	  "y": 9,
+	  "tile_name": "banaueRT_67"
+	},
+	{
+	  "x": 124,
+	  "y": 9,
+	  "tile_name": "banaueRT_68"
+	},
+	{
+	  "x": 125,
+	  "y": 9,
+	  "tile_name": "banaueRT_69"
+	},
+	{
+	  "x": 126,
+	  "y": 9,
+	  "tile_name": "banaueRT_70"
+	},
+	{
+	  "x": 131,
+	  "y": 9,
+	  "tile_name": "banaueRT2_57"
+	},
+	{
+	  "x": 132,
+	  "y": 9,
+	  "tile_name": "banaueRT2_58"
+	},
+	{
+	  "x": 133,
+	  "y": 9,
+	  "tile_name": "banaueRT2_59"
+	},
+	{
+	  "x": 134,
+	  "y": 9,
+	  "tile_name": "banaueRT2_60"
+	},
+	{
+	  "x": 135,
+	  "y": 9,
+	  "tile_name": "banaueRT2_61"
+	},
+	{
+	  "x": 136,
+	  "y": 9,
+	  "tile_name": "banaueRT2_62"
+	},
+	{
+	  "x": 137,
+	  "y": 9,
+	  "tile_name": "banaueRT2_63"
+	},
+	{
+	  "x": 138,
+	  "y": 9,
+	  "tile_name": "banaueRT2_64"
+	},
+	{
+	  "x": 139,
+	  "y": 9,
+	  "tile_name": "banaueRT2_65"
+	},
+	{
+	  "x": 140,
+	  "y": 9,
+	  "tile_name": "banaueRT2_66"
+	},
+	{
+	  "x": 141,
+	  "y": 9,
+	  "tile_name": "banaueRT2_67"
+	},
+	{
+	  "x": 142,
+	  "y": 9,
+	  "tile_name": "banaueRT2_68"
+	},
+	{
+	  "x": 143,
+	  "y": 9,
+	  "tile_name": "banaueRT2_69"
+	},
+	{
+	  "x": 147,
+	  "y": 9,
+	  "tile_name": "banaueRT2_57"
+	},
+	{
+	  "x": 148,
+	  "y": 9,
+	  "tile_name": "banaueRT2_58"
+	},
+	{
+	  "x": 149,
+	  "y": 9,
+	  "tile_name": "banaueRT2_59"
+	},
+	{
+	  "x": 150,
+	  "y": 9,
+	  "tile_name": "banaueRT2_60"
+	},
+	{
+	  "x": 151,
+	  "y": 9,
+	  "tile_name": "banaueRT2_61"
+	},
+	{
+	  "x": 152,
+	  "y": 9,
+	  "tile_name": "banaueRT2_62"
+	},
+	{
+	  "x": 153,
+	  "y": 9,
+	  "tile_name": "banaueRT2_63"
+	},
+	{
+	  "x": 154,
+	  "y": 9,
+	  "tile_name": "banaueRT2_64"
+	},
+	{
+	  "x": 155,
+	  "y": 9,
+	  "tile_name": "banaueRT2_65"
+	},
+	{
+	  "x": 156,
+	  "y": 9,
+	  "tile_name": "banaueRT2_66"
+	},
+	{
+	  "x": 157,
+	  "y": 9,
+	  "tile_name": "banaueRT2_67"
+	},
+	{
+	  "x": 158,
+	  "y": 9,
+	  "tile_name": "banaueRT2_68"
+	},
+	{
+	  "x": 159,
+	  "y": 9,
+	  "tile_name": "banaueRT2_69"
+	},
+	{
+	  "x": 4,
+	  "y": 8,
+	  "tile_name": "banaueRT2_57"
+	},
+	{
+	  "x": 5,
+	  "y": 8,
+	  "tile_name": "banaueRT2_58"
+	},
+	{
+	  "x": 6,
+	  "y": 8,
+	  "tile_name": "banaueRT2_59"
+	},
+	{
+	  "x": 7,
+	  "y": 8,
+	  "tile_name": "banaueRT2_60"
+	},
+	{
+	  "x": 8,
+	  "y": 8,
+	  "tile_name": "banaueRT2_61"
+	},
+	{
+	  "x": 9,
+	  "y": 8,
+	  "tile_name": "banaueRT2_62"
+	},
+	{
+	  "x": 10,
+	  "y": 8,
+	  "tile_name": "banaueRT2_63"
+	},
+	{
+	  "x": 11,
+	  "y": 8,
+	  "tile_name": "banaueRT2_64"
+	},
+	{
+	  "x": 12,
+	  "y": 8,
+	  "tile_name": "banaueRT2_65"
+	},
+	{
+	  "x": 13,
+	  "y": 8,
+	  "tile_name": "banaueRT2_66"
+	},
+	{
+	  "x": 14,
+	  "y": 8,
+	  "tile_name": "banaueRT2_67"
+	},
+	{
+	  "x": 15,
+	  "y": 8,
+	  "tile_name": "banaueRT2_68"
+	},
+	{
+	  "x": 16,
+	  "y": 8,
+	  "tile_name": "banaueRT2_69"
+	},
+	{
+	  "x": 20,
+	  "y": 8,
+	  "tile_name": "banaueRT_58"
+	},
+	{
+	  "x": 21,
+	  "y": 8,
+	  "tile_name": "banaueRT_59"
+	},
+	{
+	  "x": 22,
+	  "y": 8,
+	  "tile_name": "banaueRT_60"
+	},
+	{
+	  "x": 23,
+	  "y": 8,
+	  "tile_name": "banaueRT_61"
+	},
+	{
+	  "x": 24,
+	  "y": 8,
+	  "tile_name": "banaueRT_62"
+	},
+	{
+	  "x": 25,
+	  "y": 8,
+	  "tile_name": "banaueRT_63"
+	},
+	{
+	  "x": 26,
+	  "y": 8,
+	  "tile_name": "banaueRT_64"
+	},
+	{
+	  "x": 27,
+	  "y": 8,
+	  "tile_name": "banaueRT_65"
+	},
+	{
+	  "x": 28,
+	  "y": 8,
+	  "tile_name": "banaueRT_66"
+	},
+	{
+	  "x": 29,
+	  "y": 8,
+	  "tile_name": "banaueRT_67"
+	},
+	{
+	  "x": 30,
+	  "y": 8,
+	  "tile_name": "banaueRT_68"
+	},
+	{
+	  "x": 31,
+	  "y": 8,
+	  "tile_name": "banaueRT_69"
+	},
+	{
+	  "x": 32,
+	  "y": 8,
+	  "tile_name": "banaueRT_70"
+	},
+	{
+	  "x": 41,
+	  "y": 8,
+	  "tile_name": "banaueRT_42"
+	},
+	{
+	  "x": 42,
+	  "y": 8,
+	  "tile_name": "banaueRT_43"
+	},
+	{
+	  "x": 43,
+	  "y": 8,
+	  "tile_name": "banaueRT_44"
+	},
+	{
+	  "x": 44,
+	  "y": 8,
+	  "tile_name": "banaueRT_45"
+	},
+	{
+	  "x": 45,
+	  "y": 8,
+	  "tile_name": "banaueRT_46"
+	},
+	{
+	  "x": 46,
+	  "y": 8,
+	  "tile_name": "banaueRT_47"
+	},
+	{
+	  "x": 47,
+	  "y": 8,
+	  "tile_name": "banaueRT_48"
+	},
+	{
+	  "x": 48,
+	  "y": 8,
+	  "tile_name": "banaueRT_49"
+	},
+	{
+	  "x": 49,
+	  "y": 8,
+	  "tile_name": "banaueRT_50"
+	},
+	{
+	  "x": 50,
+	  "y": 8,
+	  "tile_name": "banaueRT_51"
+	},
+	{
+	  "x": 51,
+	  "y": 8,
+	  "tile_name": "banaueRT_52"
+	},
+	{
+	  "x": 52,
+	  "y": 8,
+	  "tile_name": "banaueRT_53"
+	},
+	{
+	  "x": 53,
+	  "y": 8,
+	  "tile_name": "banaueRT_54"
+	},
+	{
+	  "x": 54,
+	  "y": 8,
+	  "tile_name": "banaueRT_55"
+	},
+	{
+	  "x": 55,
+	  "y": 8,
+	  "tile_name": "banaueRT_56"
+	},
+	{
+	  "x": 56,
+	  "y": 8,
+	  "tile_name": "banaueRT_57"
+	},
+	{
+	  "x": 58,
+	  "y": 8,
+	  "tile_name": "banaueRT2_41"
+	},
+	{
+	  "x": 59,
+	  "y": 8,
+	  "tile_name": "banaueRT2_42"
+	},
+	{
+	  "x": 60,
+	  "y": 8,
+	  "tile_name": "banaueRT2_43"
+	},
+	{
+	  "x": 61,
+	  "y": 8,
+	  "tile_name": "banaueRT2_44"
+	},
+	{
+	  "x": 62,
+	  "y": 8,
+	  "tile_name": "banaueRT2_45"
+	},
+	{
+	  "x": 63,
+	  "y": 8,
+	  "tile_name": "banaueRT2_46"
+	},
+	{
+	  "x": 64,
+	  "y": 8,
+	  "tile_name": "banaueRT2_47"
+	},
+	{
+	  "x": 65,
+	  "y": 8,
+	  "tile_name": "banaueRT2_48"
+	},
+	{
+	  "x": 66,
+	  "y": 8,
+	  "tile_name": "banaueRT2_49"
+	},
+	{
+	  "x": 67,
+	  "y": 8,
+	  "tile_name": "banaueRT2_50"
+	},
+	{
+	  "x": 68,
+	  "y": 8,
+	  "tile_name": "banaueRT2_51"
+	},
+	{
+	  "x": 69,
+	  "y": 8,
+	  "tile_name": "banaueRT2_52"
+	},
+	{
+	  "x": 70,
+	  "y": 8,
+	  "tile_name": "banaueRT2_53"
+	},
+	{
+	  "x": 71,
+	  "y": 8,
+	  "tile_name": "banaueRT2_54"
+	},
+	{
+	  "x": 72,
+	  "y": 8,
+	  "tile_name": "banaueRT2_55"
+	},
+	{
+	  "x": 73,
+	  "y": 8,
+	  "tile_name": "banaueRT2_56"
+	},
+	{
+	  "x": 81,
+	  "y": 8,
+	  "tile_name": "banaueRT_42"
+	},
+	{
+	  "x": 82,
+	  "y": 8,
+	  "tile_name": "banaueRT_43"
+	},
+	{
+	  "x": 83,
+	  "y": 8,
+	  "tile_name": "banaueRT_44"
+	},
+	{
+	  "x": 84,
+	  "y": 8,
+	  "tile_name": "banaueRT_45"
+	},
+	{
+	  "x": 85,
+	  "y": 8,
+	  "tile_name": "banaueRT_46"
+	},
+	{
+	  "x": 86,
+	  "y": 8,
+	  "tile_name": "banaueRT_47"
+	},
+	{
+	  "x": 87,
+	  "y": 8,
+	  "tile_name": "banaueRT_48"
+	},
+	{
+	  "x": 88,
+	  "y": 8,
+	  "tile_name": "banaueRT_49"
+	},
+	{
+	  "x": 89,
+	  "y": 8,
+	  "tile_name": "banaueRT_50"
+	},
+	{
+	  "x": 90,
+	  "y": 8,
+	  "tile_name": "banaueRT_51"
+	},
+	{
+	  "x": 91,
+	  "y": 8,
+	  "tile_name": "banaueRT_52"
+	},
+	{
+	  "x": 92,
+	  "y": 8,
+	  "tile_name": "banaueRT_53"
+	},
+	{
+	  "x": 93,
+	  "y": 8,
+	  "tile_name": "banaueRT_54"
+	},
+	{
+	  "x": 94,
+	  "y": 8,
+	  "tile_name": "banaueRT_55"
+	},
+	{
+	  "x": 95,
+	  "y": 8,
+	  "tile_name": "banaueRT_56"
+	},
+	{
+	  "x": 96,
+	  "y": 8,
+	  "tile_name": "banaueRT_57"
+	},
+	{
+	  "x": 97,
+	  "y": 8,
+	  "tile_name": "banaueRT2_41"
+	},
+	{
+	  "x": 98,
+	  "y": 8,
+	  "tile_name": "banaueRT2_42"
+	},
+	{
+	  "x": 99,
+	  "y": 8,
+	  "tile_name": "banaueRT2_43"
+	},
+	{
+	  "x": 100,
+	  "y": 8,
+	  "tile_name": "banaueRT2_44"
+	},
+	{
+	  "x": 101,
+	  "y": 8,
+	  "tile_name": "banaueRT2_45"
+	},
+	{
+	  "x": 102,
+	  "y": 8,
+	  "tile_name": "banaueRT2_46"
+	},
+	{
+	  "x": 103,
+	  "y": 8,
+	  "tile_name": "banaueRT2_47"
+	},
+	{
+	  "x": 104,
+	  "y": 8,
+	  "tile_name": "banaueRT2_48"
+	},
+	{
+	  "x": 105,
+	  "y": 8,
+	  "tile_name": "banaueRT2_49"
+	},
+	{
+	  "x": 106,
+	  "y": 8,
+	  "tile_name": "banaueRT2_50"
+	},
+	{
+	  "x": 107,
+	  "y": 8,
+	  "tile_name": "banaueRT2_51"
+	},
+	{
+	  "x": 108,
+	  "y": 8,
+	  "tile_name": "banaueRT2_52"
+	},
+	{
+	  "x": 109,
+	  "y": 8,
+	  "tile_name": "banaueRT2_53"
+	},
+	{
+	  "x": 110,
+	  "y": 8,
+	  "tile_name": "banaueRT2_54"
+	},
+	{
+	  "x": 111,
+	  "y": 8,
+	  "tile_name": "banaueRT2_55"
+	},
+	{
+	  "x": 112,
+	  "y": 8,
+	  "tile_name": "banaueRT2_56"
+	},
+	{
+	  "x": 113,
+	  "y": 8,
+	  "tile_name": "banaueRT_42"
+	},
+	{
+	  "x": 114,
+	  "y": 8,
+	  "tile_name": "banaueRT_43"
+	},
+	{
+	  "x": 115,
+	  "y": 8,
+	  "tile_name": "banaueRT_44"
+	},
+	{
+	  "x": 116,
+	  "y": 8,
+	  "tile_name": "banaueRT_45"
+	},
+	{
+	  "x": 117,
+	  "y": 8,
+	  "tile_name": "banaueRT_46"
+	},
+	{
+	  "x": 118,
+	  "y": 8,
+	  "tile_name": "banaueRT_47"
+	},
+	{
+	  "x": 119,
+	  "y": 8,
+	  "tile_name": "banaueRT_48"
+	},
+	{
+	  "x": 120,
+	  "y": 8,
+	  "tile_name": "banaueRT_49"
+	},
+	{
+	  "x": 121,
+	  "y": 8,
+	  "tile_name": "banaueRT_50"
+	},
+	{
+	  "x": 122,
+	  "y": 8,
+	  "tile_name": "banaueRT_51"
+	},
+	{
+	  "x": 123,
+	  "y": 8,
+	  "tile_name": "banaueRT_52"
+	},
+	{
+	  "x": 124,
+	  "y": 8,
+	  "tile_name": "banaueRT_53"
+	},
+	{
+	  "x": 125,
+	  "y": 8,
+	  "tile_name": "banaueRT_54"
+	},
+	{
+	  "x": 126,
+	  "y": 8,
+	  "tile_name": "banaueRT_55"
+	},
+	{
+	  "x": 127,
+	  "y": 8,
+	  "tile_name": "banaueRT_56"
+	},
+	{
+	  "x": 128,
+	  "y": 8,
+	  "tile_name": "banaueRT_57"
+	},
+	{
+	  "x": 129,
+	  "y": 8,
+	  "tile_name": "banaueRT2_41"
+	},
+	{
+	  "x": 130,
+	  "y": 8,
+	  "tile_name": "banaueRT2_42"
+	},
+	{
+	  "x": 131,
+	  "y": 8,
+	  "tile_name": "banaueRT2_43"
+	},
+	{
+	  "x": 132,
+	  "y": 8,
+	  "tile_name": "banaueRT2_44"
+	},
+	{
+	  "x": 133,
+	  "y": 8,
+	  "tile_name": "banaueRT2_45"
+	},
+	{
+	  "x": 134,
+	  "y": 8,
+	  "tile_name": "banaueRT2_46"
+	},
+	{
+	  "x": 135,
+	  "y": 8,
+	  "tile_name": "banaueRT2_47"
+	},
+	{
+	  "x": 136,
+	  "y": 8,
+	  "tile_name": "banaueRT2_48"
+	},
+	{
+	  "x": 137,
+	  "y": 8,
+	  "tile_name": "banaueRT2_49"
+	},
+	{
+	  "x": 138,
+	  "y": 8,
+	  "tile_name": "banaueRT2_50"
+	},
+	{
+	  "x": 139,
+	  "y": 8,
+	  "tile_name": "banaueRT2_51"
+	},
+	{
+	  "x": 140,
+	  "y": 8,
+	  "tile_name": "banaueRT2_52"
+	},
+	{
+	  "x": 141,
+	  "y": 8,
+	  "tile_name": "banaueRT2_53"
+	},
+	{
+	  "x": 142,
+	  "y": 8,
+	  "tile_name": "banaueRT2_54"
+	},
+	{
+	  "x": 143,
+	  "y": 8,
+	  "tile_name": "banaueRT2_55"
+	},
+	{
+	  "x": 144,
+	  "y": 8,
+	  "tile_name": "banaueRT2_56"
+	},
+	{
+	  "x": 145,
+	  "y": 8,
+	  "tile_name": "banaueRT2_41"
+	},
+	{
+	  "x": 146,
+	  "y": 8,
+	  "tile_name": "banaueRT2_42"
+	},
+	{
+	  "x": 147,
+	  "y": 8,
+	  "tile_name": "banaueRT2_43"
+	},
+	{
+	  "x": 148,
+	  "y": 8,
+	  "tile_name": "banaueRT2_44"
+	},
+	{
+	  "x": 149,
+	  "y": 8,
+	  "tile_name": "banaueRT2_45"
+	},
+	{
+	  "x": 150,
+	  "y": 8,
+	  "tile_name": "banaueRT2_46"
+	},
+	{
+	  "x": 151,
+	  "y": 8,
+	  "tile_name": "banaueRT2_47"
+	},
+	{
+	  "x": 152,
+	  "y": 8,
+	  "tile_name": "banaueRT2_48"
+	},
+	{
+	  "x": 153,
+	  "y": 8,
+	  "tile_name": "banaueRT2_49"
+	},
+	{
+	  "x": 154,
+	  "y": 8,
+	  "tile_name": "banaueRT2_50"
+	},
+	{
+	  "x": 155,
+	  "y": 8,
+	  "tile_name": "banaueRT2_51"
+	},
+	{
+	  "x": 156,
+	  "y": 8,
+	  "tile_name": "banaueRT2_52"
+	},
+	{
+	  "x": 157,
+	  "y": 8,
+	  "tile_name": "banaueRT2_53"
+	},
+	{
+	  "x": 158,
+	  "y": 8,
+	  "tile_name": "banaueRT2_54"
+	},
+	{
+	  "x": 159,
+	  "y": 8,
+	  "tile_name": "banaueRT2_55"
+	},
+	{
+	  "x": 160,
+	  "y": 8,
+	  "tile_name": "banaueRT2_56"
+	},
+	{
+	  "x": 2,
+	  "y": 7,
+	  "tile_name": "banaueRT2_41"
+	},
+	{
+	  "x": 3,
+	  "y": 7,
+	  "tile_name": "banaueRT2_42"
+	},
+	{
+	  "x": 4,
+	  "y": 7,
+	  "tile_name": "banaueRT2_43"
+	},
+	{
+	  "x": 5,
+	  "y": 7,
+	  "tile_name": "banaueRT2_44"
+	},
+	{
+	  "x": 6,
+	  "y": 7,
+	  "tile_name": "banaueRT2_45"
+	},
+	{
+	  "x": 7,
+	  "y": 7,
+	  "tile_name": "banaueRT2_46"
+	},
+	{
+	  "x": 8,
+	  "y": 7,
+	  "tile_name": "banaueRT2_47"
+	},
+	{
+	  "x": 9,
+	  "y": 7,
+	  "tile_name": "banaueRT2_48"
+	},
+	{
+	  "x": 10,
+	  "y": 7,
+	  "tile_name": "banaueRT2_49"
+	},
+	{
+	  "x": 11,
+	  "y": 7,
+	  "tile_name": "banaueRT2_50"
+	},
+	{
+	  "x": 12,
+	  "y": 7,
+	  "tile_name": "banaueRT2_51"
+	},
+	{
+	  "x": 13,
+	  "y": 7,
+	  "tile_name": "banaueRT2_52"
+	},
+	{
+	  "x": 14,
+	  "y": 7,
+	  "tile_name": "banaueRT2_53"
+	},
+	{
+	  "x": 15,
+	  "y": 7,
+	  "tile_name": "banaueRT2_54"
+	},
+	{
+	  "x": 16,
+	  "y": 7,
+	  "tile_name": "banaueRT2_55"
+	},
+	{
+	  "x": 17,
+	  "y": 7,
+	  "tile_name": "banaueRT2_56"
+	},
+	{
+	  "x": 19,
+	  "y": 7,
+	  "tile_name": "banaueRT_42"
+	},
+	{
+	  "x": 20,
+	  "y": 7,
+	  "tile_name": "banaueRT_43"
+	},
+	{
+	  "x": 21,
+	  "y": 7,
+	  "tile_name": "banaueRT_44"
+	},
+	{
+	  "x": 22,
+	  "y": 7,
+	  "tile_name": "banaueRT_45"
+	},
+	{
+	  "x": 23,
+	  "y": 7,
+	  "tile_name": "banaueRT_46"
+	},
+	{
+	  "x": 24,
+	  "y": 7,
+	  "tile_name": "banaueRT_47"
+	},
+	{
+	  "x": 25,
+	  "y": 7,
+	  "tile_name": "banaueRT_48"
+	},
+	{
+	  "x": 26,
+	  "y": 7,
+	  "tile_name": "banaueRT_49"
+	},
+	{
+	  "x": 27,
+	  "y": 7,
+	  "tile_name": "banaueRT_50"
+	},
+	{
+	  "x": 28,
+	  "y": 7,
+	  "tile_name": "banaueRT_51"
+	},
+	{
+	  "x": 29,
+	  "y": 7,
+	  "tile_name": "banaueRT_52"
+	},
+	{
+	  "x": 30,
+	  "y": 7,
+	  "tile_name": "banaueRT_53"
+	},
+	{
+	  "x": 31,
+	  "y": 7,
+	  "tile_name": "banaueRT_54"
+	},
+	{
+	  "x": 32,
+	  "y": 7,
+	  "tile_name": "banaueRT_55"
+	},
+	{
+	  "x": 33,
+	  "y": 7,
+	  "tile_name": "banaueRT_56"
+	},
+	{
+	  "x": 34,
+	  "y": 7,
+	  "tile_name": "banaueRT_57"
+	},
+	{
+	  "x": 41,
+	  "y": 7,
+	  "tile_name": "banaueRT_26"
+	},
+	{
+	  "x": 42,
+	  "y": 7,
+	  "tile_name": "banaueRT_27"
+	},
+	{
+	  "x": 43,
+	  "y": 7,
+	  "tile_name": "banaueRT_28"
+	},
+	{
+	  "x": 44,
+	  "y": 7,
+	  "tile_name": "banaueRT_29"
+	},
+	{
+	  "x": 45,
+	  "y": 7,
+	  "tile_name": "banaueRT_30"
+	},
+	{
+	  "x": 46,
+	  "y": 7,
+	  "tile_name": "banaueRT_31"
+	},
+	{
+	  "x": 47,
+	  "y": 7,
+	  "tile_name": "banaueRT_32"
+	},
+	{
+	  "x": 48,
+	  "y": 7,
+	  "tile_name": "banaueRT_33"
+	},
+	{
+	  "x": 49,
+	  "y": 7,
+	  "tile_name": "banaueRT_34"
+	},
+	{
+	  "x": 50,
+	  "y": 7,
+	  "tile_name": "banaueRT_35"
+	},
+	{
+	  "x": 51,
+	  "y": 7,
+	  "tile_name": "banaueRT_36"
+	},
+	{
+	  "x": 52,
+	  "y": 7,
+	  "tile_name": "banaueRT_37"
+	},
+	{
+	  "x": 53,
+	  "y": 7,
+	  "tile_name": "banaueRT_38"
+	},
+	{
+	  "x": 54,
+	  "y": 7,
+	  "tile_name": "banaueRT_39"
+	},
+	{
+	  "x": 55,
+	  "y": 7,
+	  "tile_name": "banaueRT_40"
+	},
+	{
+	  "x": 56,
+	  "y": 7,
+	  "tile_name": "banaueRT_41"
+	},
+	{
+	  "x": 58,
+	  "y": 7,
+	  "tile_name": "banaueRT2_25"
+	},
+	{
+	  "x": 59,
+	  "y": 7,
+	  "tile_name": "banaueRT2_26"
+	},
+	{
+	  "x": 60,
+	  "y": 7,
+	  "tile_name": "banaueRT2_27"
+	},
+	{
+	  "x": 61,
+	  "y": 7,
+	  "tile_name": "banaueRT2_28"
+	},
+	{
+	  "x": 62,
+	  "y": 7,
+	  "tile_name": "banaueRT2_29"
+	},
+	{
+	  "x": 63,
+	  "y": 7,
+	  "tile_name": "banaueRT2_30"
+	},
+	{
+	  "x": 64,
+	  "y": 7,
+	  "tile_name": "banaueRT2_31"
+	},
+	{
+	  "x": 65,
+	  "y": 7,
+	  "tile_name": "banaueRT2_32"
+	},
+	{
+	  "x": 66,
+	  "y": 7,
+	  "tile_name": "banaueRT2_33"
+	},
+	{
+	  "x": 67,
+	  "y": 7,
+	  "tile_name": "banaueRT2_34"
+	},
+	{
+	  "x": 68,
+	  "y": 7,
+	  "tile_name": "banaueRT2_35"
+	},
+	{
+	  "x": 69,
+	  "y": 7,
+	  "tile_name": "banaueRT2_36"
+	},
+	{
+	  "x": 70,
+	  "y": 7,
+	  "tile_name": "banaueRT2_37"
+	},
+	{
+	  "x": 71,
+	  "y": 7,
+	  "tile_name": "banaueRT2_38"
+	},
+	{
+	  "x": 72,
+	  "y": 7,
+	  "tile_name": "banaueRT2_39"
+	},
+	{
+	  "x": 73,
+	  "y": 7,
+	  "tile_name": "banaueRT2_40"
+	},
+	{
+	  "x": 81,
+	  "y": 7,
+	  "tile_name": "banaueRT_26"
+	},
+	{
+	  "x": 82,
+	  "y": 7,
+	  "tile_name": "banaueRT_27"
+	},
+	{
+	  "x": 83,
+	  "y": 7,
+	  "tile_name": "banaueRT_28"
+	},
+	{
+	  "x": 84,
+	  "y": 7,
+	  "tile_name": "banaueRT_29"
+	},
+	{
+	  "x": 85,
+	  "y": 7,
+	  "tile_name": "banaueRT_30"
+	},
+	{
+	  "x": 86,
+	  "y": 7,
+	  "tile_name": "banaueRT_31"
+	},
+	{
+	  "x": 87,
+	  "y": 7,
+	  "tile_name": "banaueRT_32"
+	},
+	{
+	  "x": 88,
+	  "y": 7,
+	  "tile_name": "banaueRT_33"
+	},
+	{
+	  "x": 89,
+	  "y": 7,
+	  "tile_name": "banaueRT_34"
+	},
+	{
+	  "x": 90,
+	  "y": 7,
+	  "tile_name": "banaueRT_35"
+	},
+	{
+	  "x": 91,
+	  "y": 7,
+	  "tile_name": "banaueRT_36"
+	},
+	{
+	  "x": 92,
+	  "y": 7,
+	  "tile_name": "banaueRT_37"
+	},
+	{
+	  "x": 93,
+	  "y": 7,
+	  "tile_name": "banaueRT_38"
+	},
+	{
+	  "x": 94,
+	  "y": 7,
+	  "tile_name": "banaueRT_39"
+	},
+	{
+	  "x": 95,
+	  "y": 7,
+	  "tile_name": "banaueRT_40"
+	},
+	{
+	  "x": 96,
+	  "y": 7,
+	  "tile_name": "banaueRT_41"
+	},
+	{
+	  "x": 97,
+	  "y": 7,
+	  "tile_name": "banaueRT2_25"
+	},
+	{
+	  "x": 98,
+	  "y": 7,
+	  "tile_name": "banaueRT2_26"
+	},
+	{
+	  "x": 99,
+	  "y": 7,
+	  "tile_name": "banaueRT2_27"
+	},
+	{
+	  "x": 100,
+	  "y": 7,
+	  "tile_name": "banaueRT2_28"
+	},
+	{
+	  "x": 101,
+	  "y": 7,
+	  "tile_name": "banaueRT2_29"
+	},
+	{
+	  "x": 102,
+	  "y": 7,
+	  "tile_name": "banaueRT2_30"
+	},
+	{
+	  "x": 103,
+	  "y": 7,
+	  "tile_name": "banaueRT2_31"
+	},
+	{
+	  "x": 104,
+	  "y": 7,
+	  "tile_name": "banaueRT2_32"
+	},
+	{
+	  "x": 105,
+	  "y": 7,
+	  "tile_name": "banaueRT2_33"
+	},
+	{
+	  "x": 106,
+	  "y": 7,
+	  "tile_name": "banaueRT2_34"
+	},
+	{
+	  "x": 107,
+	  "y": 7,
+	  "tile_name": "banaueRT2_35"
+	},
+	{
+	  "x": 108,
+	  "y": 7,
+	  "tile_name": "banaueRT2_36"
+	},
+	{
+	  "x": 109,
+	  "y": 7,
+	  "tile_name": "banaueRT2_37"
+	},
+	{
+	  "x": 110,
+	  "y": 7,
+	  "tile_name": "banaueRT2_38"
+	},
+	{
+	  "x": 111,
+	  "y": 7,
+	  "tile_name": "banaueRT2_39"
+	},
+	{
+	  "x": 112,
+	  "y": 7,
+	  "tile_name": "banaueRT2_40"
+	},
+	{
+	  "x": 113,
+	  "y": 7,
+	  "tile_name": "banaueRT_26"
+	},
+	{
+	  "x": 114,
+	  "y": 7,
+	  "tile_name": "banaueRT_27"
+	},
+	{
+	  "x": 115,
+	  "y": 7,
+	  "tile_name": "banaueRT_28"
+	},
+	{
+	  "x": 116,
+	  "y": 7,
+	  "tile_name": "banaueRT_29"
+	},
+	{
+	  "x": 117,
+	  "y": 7,
+	  "tile_name": "banaueRT_30"
+	},
+	{
+	  "x": 118,
+	  "y": 7,
+	  "tile_name": "banaueRT_31"
+	},
+	{
+	  "x": 119,
+	  "y": 7,
+	  "tile_name": "banaueRT_32"
+	},
+	{
+	  "x": 120,
+	  "y": 7,
+	  "tile_name": "banaueRT_33"
+	},
+	{
+	  "x": 121,
+	  "y": 7,
+	  "tile_name": "banaueRT_34"
+	},
+	{
+	  "x": 122,
+	  "y": 7,
+	  "tile_name": "banaueRT_35"
+	},
+	{
+	  "x": 123,
+	  "y": 7,
+	  "tile_name": "banaueRT_36"
+	},
+	{
+	  "x": 124,
+	  "y": 7,
+	  "tile_name": "banaueRT_37"
+	},
+	{
+	  "x": 125,
+	  "y": 7,
+	  "tile_name": "banaueRT_38"
+	},
+	{
+	  "x": 126,
+	  "y": 7,
+	  "tile_name": "banaueRT_39"
+	},
+	{
+	  "x": 127,
+	  "y": 7,
+	  "tile_name": "banaueRT_40"
+	},
+	{
+	  "x": 128,
+	  "y": 7,
+	  "tile_name": "banaueRT_41"
+	},
+	{
+	  "x": 129,
+	  "y": 7,
+	  "tile_name": "banaueRT2_25"
+	},
+	{
+	  "x": 130,
+	  "y": 7,
+	  "tile_name": "banaueRT2_26"
+	},
+	{
+	  "x": 131,
+	  "y": 7,
+	  "tile_name": "banaueRT2_27"
+	},
+	{
+	  "x": 132,
+	  "y": 7,
+	  "tile_name": "banaueRT2_28"
+	},
+	{
+	  "x": 133,
+	  "y": 7,
+	  "tile_name": "banaueRT2_29"
+	},
+	{
+	  "x": 134,
+	  "y": 7,
+	  "tile_name": "banaueRT2_30"
+	},
+	{
+	  "x": 135,
+	  "y": 7,
+	  "tile_name": "banaueRT2_31"
+	},
+	{
+	  "x": 136,
+	  "y": 7,
+	  "tile_name": "banaueRT2_32"
+	},
+	{
+	  "x": 137,
+	  "y": 7,
+	  "tile_name": "banaueRT2_33"
+	},
+	{
+	  "x": 138,
+	  "y": 7,
+	  "tile_name": "banaueRT2_34"
+	},
+	{
+	  "x": 139,
+	  "y": 7,
+	  "tile_name": "banaueRT2_35"
+	},
+	{
+	  "x": 140,
+	  "y": 7,
+	  "tile_name": "banaueRT2_36"
+	},
+	{
+	  "x": 141,
+	  "y": 7,
+	  "tile_name": "banaueRT2_37"
+	},
+	{
+	  "x": 142,
+	  "y": 7,
+	  "tile_name": "banaueRT2_38"
+	},
+	{
+	  "x": 143,
+	  "y": 7,
+	  "tile_name": "banaueRT2_39"
+	},
+	{
+	  "x": 144,
+	  "y": 7,
+	  "tile_name": "banaueRT2_40"
+	},
+	{
+	  "x": 145,
+	  "y": 7,
+	  "tile_name": "banaueRT2_25"
+	},
+	{
+	  "x": 146,
+	  "y": 7,
+	  "tile_name": "banaueRT2_26"
+	},
+	{
+	  "x": 147,
+	  "y": 7,
+	  "tile_name": "banaueRT2_27"
+	},
+	{
+	  "x": 148,
+	  "y": 7,
+	  "tile_name": "banaueRT2_28"
+	},
+	{
+	  "x": 149,
+	  "y": 7,
+	  "tile_name": "banaueRT2_29"
+	},
+	{
+	  "x": 150,
+	  "y": 7,
+	  "tile_name": "banaueRT2_30"
+	},
+	{
+	  "x": 151,
+	  "y": 7,
+	  "tile_name": "banaueRT2_31"
+	},
+	{
+	  "x": 152,
+	  "y": 7,
+	  "tile_name": "banaueRT2_32"
+	},
+	{
+	  "x": 153,
+	  "y": 7,
+	  "tile_name": "banaueRT2_33"
+	},
+	{
+	  "x": 154,
+	  "y": 7,
+	  "tile_name": "banaueRT2_34"
+	},
+	{
+	  "x": 155,
+	  "y": 7,
+	  "tile_name": "banaueRT2_35"
+	},
+	{
+	  "x": 156,
+	  "y": 7,
+	  "tile_name": "banaueRT2_36"
+	},
+	{
+	  "x": 157,
+	  "y": 7,
+	  "tile_name": "banaueRT2_37"
+	},
+	{
+	  "x": 158,
+	  "y": 7,
+	  "tile_name": "banaueRT2_38"
+	},
+	{
+	  "x": 159,
+	  "y": 7,
+	  "tile_name": "banaueRT2_39"
+	},
+	{
+	  "x": 160,
+	  "y": 7,
+	  "tile_name": "banaueRT2_40"
+	},
+	{
+	  "x": 2,
+	  "y": 6,
+	  "tile_name": "banaueRT2_25"
+	},
+	{
+	  "x": 3,
+	  "y": 6,
+	  "tile_name": "banaueRT2_26"
+	},
+	{
+	  "x": 4,
+	  "y": 6,
+	  "tile_name": "banaueRT2_27"
+	},
+	{
+	  "x": 5,
+	  "y": 6,
+	  "tile_name": "banaueRT2_28"
+	},
+	{
+	  "x": 6,
+	  "y": 6,
+	  "tile_name": "banaueRT2_29"
+	},
+	{
+	  "x": 7,
+	  "y": 6,
+	  "tile_name": "banaueRT2_30"
+	},
+	{
+	  "x": 8,
+	  "y": 6,
+	  "tile_name": "banaueRT2_31"
+	},
+	{
+	  "x": 9,
+	  "y": 6,
+	  "tile_name": "banaueRT2_32"
+	},
+	{
+	  "x": 10,
+	  "y": 6,
+	  "tile_name": "banaueRT2_33"
+	},
+	{
+	  "x": 11,
+	  "y": 6,
+	  "tile_name": "banaueRT2_34"
+	},
+	{
+	  "x": 12,
+	  "y": 6,
+	  "tile_name": "banaueRT2_35"
+	},
+	{
+	  "x": 13,
+	  "y": 6,
+	  "tile_name": "banaueRT2_36"
+	},
+	{
+	  "x": 14,
+	  "y": 6,
+	  "tile_name": "banaueRT2_37"
+	},
+	{
+	  "x": 15,
+	  "y": 6,
+	  "tile_name": "banaueRT2_38"
+	},
+	{
+	  "x": 16,
+	  "y": 6,
+	  "tile_name": "banaueRT2_39"
+	},
+	{
+	  "x": 17,
+	  "y": 6,
+	  "tile_name": "banaueRT2_40"
+	},
+	{
+	  "x": 19,
+	  "y": 6,
+	  "tile_name": "banaueRT_26"
+	},
+	{
+	  "x": 20,
+	  "y": 6,
+	  "tile_name": "banaueRT_27"
+	},
+	{
+	  "x": 21,
+	  "y": 6,
+	  "tile_name": "banaueRT_28"
+	},
+	{
+	  "x": 22,
+	  "y": 6,
+	  "tile_name": "banaueRT_29"
+	},
+	{
+	  "x": 23,
+	  "y": 6,
+	  "tile_name": "banaueRT_30"
+	},
+	{
+	  "x": 24,
+	  "y": 6,
+	  "tile_name": "banaueRT_31"
+	},
+	{
+	  "x": 25,
+	  "y": 6,
+	  "tile_name": "banaueRT_32"
+	},
+	{
+	  "x": 26,
+	  "y": 6,
+	  "tile_name": "banaueRT_33"
+	},
+	{
+	  "x": 27,
+	  "y": 6,
+	  "tile_name": "banaueRT_34"
+	},
+	{
+	  "x": 28,
+	  "y": 6,
+	  "tile_name": "banaueRT_35"
+	},
+	{
+	  "x": 29,
+	  "y": 6,
+	  "tile_name": "banaueRT_36"
+	},
+	{
+	  "x": 30,
+	  "y": 6,
+	  "tile_name": "banaueRT_37"
+	},
+	{
+	  "x": 31,
+	  "y": 6,
+	  "tile_name": "banaueRT_38"
+	},
+	{
+	  "x": 32,
+	  "y": 6,
+	  "tile_name": "banaueRT_39"
+	},
+	{
+	  "x": 33,
+	  "y": 6,
+	  "tile_name": "banaueRT_40"
+	},
+	{
+	  "x": 34,
+	  "y": 6,
+	  "tile_name": "banaueRT_41"
+	},
+	{
+	  "x": 41,
+	  "y": 6,
+	  "tile_name": "banaueRT_11"
+	},
+	{
+	  "x": 42,
+	  "y": 6,
+	  "tile_name": "banaueRT_12"
+	},
+	{
+	  "x": 43,
+	  "y": 6,
+	  "tile_name": "banaueRT_13"
+	},
+	{
+	  "x": 44,
+	  "y": 6,
+	  "tile_name": "banaueRT_14"
+	},
+	{
+	  "x": 45,
+	  "y": 6,
+	  "tile_name": "banaueRT_15"
+	},
+	{
+	  "x": 46,
+	  "y": 6,
+	  "tile_name": "banaueRT_16"
+	},
+	{
+	  "x": 47,
+	  "y": 6,
+	  "tile_name": "banaueRT_17"
+	},
+	{
+	  "x": 48,
+	  "y": 6,
+	  "tile_name": "banaueRT_18"
+	},
+	{
+	  "x": 49,
+	  "y": 6,
+	  "tile_name": "banaueRT_19"
+	},
+	{
+	  "x": 50,
+	  "y": 6,
+	  "tile_name": "banaueRT_20"
+	},
+	{
+	  "x": 51,
+	  "y": 6,
+	  "tile_name": "banaueRT_21"
+	},
+	{
+	  "x": 52,
+	  "y": 6,
+	  "tile_name": "banaueRT_22"
+	},
+	{
+	  "x": 53,
+	  "y": 6,
+	  "tile_name": "banaueRT_23"
+	},
+	{
+	  "x": 54,
+	  "y": 6,
+	  "tile_name": "banaueRT_24"
+	},
+	{
+	  "x": 55,
+	  "y": 6,
+	  "tile_name": "banaueRT_25"
+	},
+	{
+	  "x": 59,
+	  "y": 6,
+	  "tile_name": "banaueRT2_10"
+	},
+	{
+	  "x": 60,
+	  "y": 6,
+	  "tile_name": "banaueRT2_11"
+	},
+	{
+	  "x": 61,
+	  "y": 6,
+	  "tile_name": "banaueRT2_12"
+	},
+	{
+	  "x": 62,
+	  "y": 6,
+	  "tile_name": "banaueRT2_13"
+	},
+	{
+	  "x": 63,
+	  "y": 6,
+	  "tile_name": "banaueRT2_14"
+	},
+	{
+	  "x": 64,
+	  "y": 6,
+	  "tile_name": "banaueRT2_15"
+	},
+	{
+	  "x": 65,
+	  "y": 6,
+	  "tile_name": "banaueRT2_16"
+	},
+	{
+	  "x": 66,
+	  "y": 6,
+	  "tile_name": "banaueRT2_17"
+	},
+	{
+	  "x": 67,
+	  "y": 6,
+	  "tile_name": "banaueRT2_18"
+	},
+	{
+	  "x": 68,
+	  "y": 6,
+	  "tile_name": "banaueRT2_19"
+	},
+	{
+	  "x": 69,
+	  "y": 6,
+	  "tile_name": "banaueRT2_20"
+	},
+	{
+	  "x": 70,
+	  "y": 6,
+	  "tile_name": "banaueRT2_21"
+	},
+	{
+	  "x": 71,
+	  "y": 6,
+	  "tile_name": "banaueRT2_22"
+	},
+	{
+	  "x": 72,
+	  "y": 6,
+	  "tile_name": "banaueRT2_23"
+	},
+	{
+	  "x": 73,
+	  "y": 6,
+	  "tile_name": "banaueRT2_24"
+	},
+	{
+	  "x": 81,
+	  "y": 6,
+	  "tile_name": "banaueRT_11"
+	},
+	{
+	  "x": 82,
+	  "y": 6,
+	  "tile_name": "banaueRT_12"
+	},
+	{
+	  "x": 83,
+	  "y": 6,
+	  "tile_name": "banaueRT_13"
+	},
+	{
+	  "x": 84,
+	  "y": 6,
+	  "tile_name": "banaueRT_14"
+	},
+	{
+	  "x": 85,
+	  "y": 6,
+	  "tile_name": "banaueRT_15"
+	},
+	{
+	  "x": 86,
+	  "y": 6,
+	  "tile_name": "banaueRT_16"
+	},
+	{
+	  "x": 87,
+	  "y": 6,
+	  "tile_name": "banaueRT_17"
+	},
+	{
+	  "x": 88,
+	  "y": 6,
+	  "tile_name": "banaueRT_18"
+	},
+	{
+	  "x": 89,
+	  "y": 6,
+	  "tile_name": "banaueRT_19"
+	},
+	{
+	  "x": 90,
+	  "y": 6,
+	  "tile_name": "banaueRT_20"
+	},
+	{
+	  "x": 91,
+	  "y": 6,
+	  "tile_name": "banaueRT_21"
+	},
+	{
+	  "x": 92,
+	  "y": 6,
+	  "tile_name": "banaueRT_22"
+	},
+	{
+	  "x": 93,
+	  "y": 6,
+	  "tile_name": "banaueRT_23"
+	},
+	{
+	  "x": 94,
+	  "y": 6,
+	  "tile_name": "banaueRT_24"
+	},
+	{
+	  "x": 95,
+	  "y": 6,
+	  "tile_name": "banaueRT_25"
+	},
+	{
+	  "x": 98,
+	  "y": 6,
+	  "tile_name": "banaueRT2_10"
+	},
+	{
+	  "x": 99,
+	  "y": 6,
+	  "tile_name": "banaueRT2_11"
+	},
+	{
+	  "x": 100,
+	  "y": 6,
+	  "tile_name": "banaueRT2_12"
+	},
+	{
+	  "x": 101,
+	  "y": 6,
+	  "tile_name": "banaueRT2_13"
+	},
+	{
+	  "x": 102,
+	  "y": 6,
+	  "tile_name": "banaueRT2_14"
+	},
+	{
+	  "x": 103,
+	  "y": 6,
+	  "tile_name": "banaueRT2_15"
+	},
+	{
+	  "x": 104,
+	  "y": 6,
+	  "tile_name": "banaueRT2_16"
+	},
+	{
+	  "x": 105,
+	  "y": 6,
+	  "tile_name": "banaueRT2_17"
+	},
+	{
+	  "x": 106,
+	  "y": 6,
+	  "tile_name": "banaueRT2_18"
+	},
+	{
+	  "x": 107,
+	  "y": 6,
+	  "tile_name": "banaueRT2_19"
+	},
+	{
+	  "x": 108,
+	  "y": 6,
+	  "tile_name": "banaueRT2_20"
+	},
+	{
+	  "x": 109,
+	  "y": 6,
+	  "tile_name": "banaueRT2_21"
+	},
+	{
+	  "x": 110,
+	  "y": 6,
+	  "tile_name": "banaueRT2_22"
+	},
+	{
+	  "x": 111,
+	  "y": 6,
+	  "tile_name": "banaueRT2_23"
+	},
+	{
+	  "x": 112,
+	  "y": 6,
+	  "tile_name": "banaueRT2_24"
+	},
+	{
+	  "x": 113,
+	  "y": 6,
+	  "tile_name": "banaueRT_11"
+	},
+	{
+	  "x": 114,
+	  "y": 6,
+	  "tile_name": "banaueRT_12"
+	},
+	{
+	  "x": 115,
+	  "y": 6,
+	  "tile_name": "banaueRT_13"
+	},
+	{
+	  "x": 116,
+	  "y": 6,
+	  "tile_name": "banaueRT_14"
+	},
+	{
+	  "x": 117,
+	  "y": 6,
+	  "tile_name": "banaueRT_15"
+	},
+	{
+	  "x": 118,
+	  "y": 6,
+	  "tile_name": "banaueRT_16"
+	},
+	{
+	  "x": 119,
+	  "y": 6,
+	  "tile_name": "banaueRT_17"
+	},
+	{
+	  "x": 120,
+	  "y": 6,
+	  "tile_name": "banaueRT_18"
+	},
+	{
+	  "x": 121,
+	  "y": 6,
+	  "tile_name": "banaueRT_19"
+	},
+	{
+	  "x": 122,
+	  "y": 6,
+	  "tile_name": "banaueRT_20"
+	},
+	{
+	  "x": 123,
+	  "y": 6,
+	  "tile_name": "banaueRT_21"
+	},
+	{
+	  "x": 124,
+	  "y": 6,
+	  "tile_name": "banaueRT_22"
+	},
+	{
+	  "x": 125,
+	  "y": 6,
+	  "tile_name": "banaueRT_23"
+	},
+	{
+	  "x": 126,
+	  "y": 6,
+	  "tile_name": "banaueRT_24"
+	},
+	{
+	  "x": 127,
+	  "y": 6,
+	  "tile_name": "banaueRT_25"
+	},
+	{
+	  "x": 130,
+	  "y": 6,
+	  "tile_name": "banaueRT2_10"
+	},
+	{
+	  "x": 131,
+	  "y": 6,
+	  "tile_name": "banaueRT2_11"
+	},
+	{
+	  "x": 132,
+	  "y": 6,
+	  "tile_name": "banaueRT2_12"
+	},
+	{
+	  "x": 133,
+	  "y": 6,
+	  "tile_name": "banaueRT2_13"
+	},
+	{
+	  "x": 134,
+	  "y": 6,
+	  "tile_name": "banaueRT2_14"
+	},
+	{
+	  "x": 135,
+	  "y": 6,
+	  "tile_name": "banaueRT2_15"
+	},
+	{
+	  "x": 136,
+	  "y": 6,
+	  "tile_name": "banaueRT2_16"
+	},
+	{
+	  "x": 137,
+	  "y": 6,
+	  "tile_name": "banaueRT2_17"
+	},
+	{
+	  "x": 138,
+	  "y": 6,
+	  "tile_name": "banaueRT2_18"
+	},
+	{
+	  "x": 139,
+	  "y": 6,
+	  "tile_name": "banaueRT2_19"
+	},
+	{
+	  "x": 140,
+	  "y": 6,
+	  "tile_name": "banaueRT2_20"
+	},
+	{
+	  "x": 141,
+	  "y": 6,
+	  "tile_name": "banaueRT2_21"
+	},
+	{
+	  "x": 142,
+	  "y": 6,
+	  "tile_name": "banaueRT2_22"
+	},
+	{
+	  "x": 143,
+	  "y": 6,
+	  "tile_name": "banaueRT2_23"
+	},
+	{
+	  "x": 144,
+	  "y": 6,
+	  "tile_name": "banaueRT2_24"
+	},
+	{
+	  "x": 146,
+	  "y": 6,
+	  "tile_name": "banaueRT2_10"
+	},
+	{
+	  "x": 147,
+	  "y": 6,
+	  "tile_name": "banaueRT2_11"
+	},
+	{
+	  "x": 148,
+	  "y": 6,
+	  "tile_name": "banaueRT2_12"
+	},
+	{
+	  "x": 149,
+	  "y": 6,
+	  "tile_name": "banaueRT2_13"
+	},
+	{
+	  "x": 150,
+	  "y": 6,
+	  "tile_name": "banaueRT2_14"
+	},
+	{
+	  "x": 151,
+	  "y": 6,
+	  "tile_name": "banaueRT2_15"
+	},
+	{
+	  "x": 152,
+	  "y": 6,
+	  "tile_name": "banaueRT2_16"
+	},
+	{
+	  "x": 153,
+	  "y": 6,
+	  "tile_name": "banaueRT2_17"
+	},
+	{
+	  "x": 154,
+	  "y": 6,
+	  "tile_name": "banaueRT2_18"
+	},
+	{
+	  "x": 155,
+	  "y": 6,
+	  "tile_name": "banaueRT2_19"
+	},
+	{
+	  "x": 156,
+	  "y": 6,
+	  "tile_name": "banaueRT2_20"
+	},
+	{
+	  "x": 157,
+	  "y": 6,
+	  "tile_name": "banaueRT2_21"
+	},
+	{
+	  "x": 158,
+	  "y": 6,
+	  "tile_name": "banaueRT2_22"
+	},
+	{
+	  "x": 159,
+	  "y": 6,
+	  "tile_name": "banaueRT2_23"
+	},
+	{
+	  "x": 160,
+	  "y": 6,
+	  "tile_name": "banaueRT2_24"
+	},
+	{
+	  "x": -14,
+	  "y": 5,
+	  "tile_name": "banaueRT_71"
+	},
+	{
+	  "x": -13,
+	  "y": 5,
+	  "tile_name": "banaueRT_72"
+	},
+	{
+	  "x": -12,
+	  "y": 5,
+	  "tile_name": "banaueRT_73"
+	},
+	{
+	  "x": -11,
+	  "y": 5,
+	  "tile_name": "banaueRT_74"
+	},
+	{
+	  "x": -10,
+	  "y": 5,
+	  "tile_name": "banaueRT_75"
+	},
+	{
+	  "x": -9,
+	  "y": 5,
+	  "tile_name": "banaueRT_76"
+	},
+	{
+	  "x": -8,
+	  "y": 5,
+	  "tile_name": "banaueRT_77"
+	},
+	{
+	  "x": -7,
+	  "y": 5,
+	  "tile_name": "banaueRT_78"
+	},
+	{
+	  "x": -6,
+	  "y": 5,
+	  "tile_name": "banaueRT_79"
+	},
+	{
+	  "x": -5,
+	  "y": 5,
+	  "tile_name": "banaueRT_80"
+	},
+	{
+	  "x": 3,
+	  "y": 5,
+	  "tile_name": "banaueRT2_10"
+	},
+	{
+	  "x": 4,
+	  "y": 5,
+	  "tile_name": "banaueRT2_11"
+	},
+	{
+	  "x": 5,
+	  "y": 5,
+	  "tile_name": "banaueRT2_12"
+	},
+	{
+	  "x": 6,
+	  "y": 5,
+	  "tile_name": "banaueRT2_13"
+	},
+	{
+	  "x": 7,
+	  "y": 5,
+	  "tile_name": "banaueRT2_14"
+	},
+	{
+	  "x": 8,
+	  "y": 5,
+	  "tile_name": "banaueRT2_15"
+	},
+	{
+	  "x": 9,
+	  "y": 5,
+	  "tile_name": "banaueRT2_16"
+	},
+	{
+	  "x": 10,
+	  "y": 5,
+	  "tile_name": "banaueRT2_17"
+	},
+	{
+	  "x": 11,
+	  "y": 5,
+	  "tile_name": "banaueRT2_18"
+	},
+	{
+	  "x": 12,
+	  "y": 5,
+	  "tile_name": "banaueRT2_19"
+	},
+	{
+	  "x": 13,
+	  "y": 5,
+	  "tile_name": "banaueRT2_20"
+	},
+	{
+	  "x": 14,
+	  "y": 5,
+	  "tile_name": "banaueRT2_21"
+	},
+	{
+	  "x": 15,
+	  "y": 5,
+	  "tile_name": "banaueRT2_22"
+	},
+	{
+	  "x": 16,
+	  "y": 5,
+	  "tile_name": "banaueRT2_23"
+	},
+	{
+	  "x": 17,
+	  "y": 5,
+	  "tile_name": "banaueRT2_24"
+	},
+	{
+	  "x": 19,
+	  "y": 5,
+	  "tile_name": "banaueRT_11"
+	},
+	{
+	  "x": 20,
+	  "y": 5,
+	  "tile_name": "banaueRT_12"
+	},
+	{
+	  "x": 21,
+	  "y": 5,
+	  "tile_name": "banaueRT_13"
+	},
+	{
+	  "x": 22,
+	  "y": 5,
+	  "tile_name": "banaueRT_14"
+	},
+	{
+	  "x": 23,
+	  "y": 5,
+	  "tile_name": "banaueRT_15"
+	},
+	{
+	  "x": 24,
+	  "y": 5,
+	  "tile_name": "banaueRT_16"
+	},
+	{
+	  "x": 25,
+	  "y": 5,
+	  "tile_name": "banaueRT_17"
+	},
+	{
+	  "x": 26,
+	  "y": 5,
+	  "tile_name": "banaueRT_18"
+	},
+	{
+	  "x": 27,
+	  "y": 5,
+	  "tile_name": "banaueRT_19"
+	},
+	{
+	  "x": 28,
+	  "y": 5,
+	  "tile_name": "banaueRT_20"
+	},
+	{
+	  "x": 29,
+	  "y": 5,
+	  "tile_name": "banaueRT_21"
+	},
+	{
+	  "x": 30,
+	  "y": 5,
+	  "tile_name": "banaueRT_22"
+	},
+	{
+	  "x": 31,
+	  "y": 5,
+	  "tile_name": "banaueRT_23"
+	},
+	{
+	  "x": 32,
+	  "y": 5,
+	  "tile_name": "banaueRT_24"
+	},
+	{
+	  "x": 33,
+	  "y": 5,
+	  "tile_name": "banaueRT_25"
+	},
+	{
+	  "x": 44,
+	  "y": 5,
+	  "tile_name": "banaueRT_0"
+	},
+	{
+	  "x": 45,
+	  "y": 5,
+	  "tile_name": "banaueRT_1"
+	},
+	{
+	  "x": 46,
+	  "y": 5,
+	  "tile_name": "banaueRT_2"
+	},
+	{
+	  "x": 47,
+	  "y": 5,
+	  "tile_name": "banaueRT_3"
+	},
+	{
+	  "x": 48,
+	  "y": 5,
+	  "tile_name": "banaueRT_4"
+	},
+	{
+	  "x": 49,
+	  "y": 5,
+	  "tile_name": "banaueRT_5"
+	},
+	{
+	  "x": 50,
+	  "y": 5,
+	  "tile_name": "banaueRT_6"
+	},
+	{
+	  "x": 51,
+	  "y": 5,
+	  "tile_name": "banaueRT_7"
+	},
+	{
+	  "x": 52,
+	  "y": 5,
+	  "tile_name": "banaueRT_8"
+	},
+	{
+	  "x": 53,
+	  "y": 5,
+	  "tile_name": "banaueRT_9"
+	},
+	{
+	  "x": 54,
+	  "y": 5,
+	  "tile_name": "banaueRT_10"
+	},
+	{
+	  "x": 61,
+	  "y": 5,
+	  "tile_name": "banaueRT2_0"
+	},
+	{
+	  "x": 62,
+	  "y": 5,
+	  "tile_name": "banaueRT2_1"
+	},
+	{
+	  "x": 63,
+	  "y": 5,
+	  "tile_name": "banaueRT2_2"
+	},
+	{
+	  "x": 64,
+	  "y": 5,
+	  "tile_name": "banaueRT2_3"
+	},
+	{
+	  "x": 65,
+	  "y": 5,
+	  "tile_name": "banaueRT2_4"
+	},
+	{
+	  "x": 66,
+	  "y": 5,
+	  "tile_name": "banaueRT2_5"
+	},
+	{
+	  "x": 67,
+	  "y": 5,
+	  "tile_name": "banaueRT2_6"
+	},
+	{
+	  "x": 68,
+	  "y": 5,
+	  "tile_name": "banaueRT2_7"
+	},
+	{
+	  "x": 69,
+	  "y": 5,
+	  "tile_name": "banaueRT2_8"
+	},
+	{
+	  "x": 70,
+	  "y": 5,
+	  "tile_name": "banaueRT2_9"
+	},
+	{
+	  "x": 84,
+	  "y": 5,
+	  "tile_name": "banaueRT_0"
+	},
+	{
+	  "x": 85,
+	  "y": 5,
+	  "tile_name": "banaueRT_1"
+	},
+	{
+	  "x": 86,
+	  "y": 5,
+	  "tile_name": "banaueRT_2"
+	},
+	{
+	  "x": 87,
+	  "y": 5,
+	  "tile_name": "banaueRT_3"
+	},
+	{
+	  "x": 88,
+	  "y": 5,
+	  "tile_name": "banaueRT_4"
+	},
+	{
+	  "x": 89,
+	  "y": 5,
+	  "tile_name": "banaueRT_5"
+	},
+	{
+	  "x": 90,
+	  "y": 5,
+	  "tile_name": "banaueRT_6"
+	},
+	{
+	  "x": 91,
+	  "y": 5,
+	  "tile_name": "banaueRT_7"
+	},
+	{
+	  "x": 92,
+	  "y": 5,
+	  "tile_name": "banaueRT_8"
+	},
+	{
+	  "x": 93,
+	  "y": 5,
+	  "tile_name": "banaueRT_9"
+	},
+	{
+	  "x": 94,
+	  "y": 5,
+	  "tile_name": "banaueRT_10"
+	},
+	{
+	  "x": 100,
+	  "y": 5,
+	  "tile_name": "banaueRT2_0"
+	},
+	{
+	  "x": 101,
+	  "y": 5,
+	  "tile_name": "banaueRT2_1"
+	},
+	{
+	  "x": 102,
+	  "y": 5,
+	  "tile_name": "banaueRT2_2"
+	},
+	{
+	  "x": 103,
+	  "y": 5,
+	  "tile_name": "banaueRT2_3"
+	},
+	{
+	  "x": 104,
+	  "y": 5,
+	  "tile_name": "banaueRT2_4"
+	},
+	{
+	  "x": 105,
+	  "y": 5,
+	  "tile_name": "banaueRT2_5"
+	},
+	{
+	  "x": 106,
+	  "y": 5,
+	  "tile_name": "banaueRT2_6"
+	},
+	{
+	  "x": 107,
+	  "y": 5,
+	  "tile_name": "banaueRT2_7"
+	},
+	{
+	  "x": 108,
+	  "y": 5,
+	  "tile_name": "banaueRT2_8"
+	},
+	{
+	  "x": 109,
+	  "y": 5,
+	  "tile_name": "banaueRT2_9"
+	},
+	{
+	  "x": 116,
+	  "y": 5,
+	  "tile_name": "banaueRT_0"
+	},
+	{
+	  "x": 117,
+	  "y": 5,
+	  "tile_name": "banaueRT_1"
+	},
+	{
+	  "x": 118,
+	  "y": 5,
+	  "tile_name": "banaueRT_2"
+	},
+	{
+	  "x": 119,
+	  "y": 5,
+	  "tile_name": "banaueRT_3"
+	},
+	{
+	  "x": 120,
+	  "y": 5,
+	  "tile_name": "banaueRT_4"
+	},
+	{
+	  "x": 121,
+	  "y": 5,
+	  "tile_name": "banaueRT_5"
+	},
+	{
+	  "x": 122,
+	  "y": 5,
+	  "tile_name": "banaueRT_6"
+	},
+	{
+	  "x": 123,
+	  "y": 5,
+	  "tile_name": "banaueRT_7"
+	},
+	{
+	  "x": 124,
+	  "y": 5,
+	  "tile_name": "banaueRT_8"
+	},
+	{
+	  "x": 125,
+	  "y": 5,
+	  "tile_name": "banaueRT_9"
+	},
+	{
+	  "x": 126,
+	  "y": 5,
+	  "tile_name": "banaueRT_10"
+	},
+	{
+	  "x": 132,
+	  "y": 5,
+	  "tile_name": "banaueRT2_0"
+	},
+	{
+	  "x": 133,
+	  "y": 5,
+	  "tile_name": "banaueRT2_1"
+	},
+	{
+	  "x": 134,
+	  "y": 5,
+	  "tile_name": "banaueRT2_2"
+	},
+	{
+	  "x": 135,
+	  "y": 5,
+	  "tile_name": "banaueRT2_3"
+	},
+	{
+	  "x": 136,
+	  "y": 5,
+	  "tile_name": "banaueRT2_4"
+	},
+	{
+	  "x": 137,
+	  "y": 5,
+	  "tile_name": "banaueRT2_5"
+	},
+	{
+	  "x": 138,
+	  "y": 5,
+	  "tile_name": "banaueRT2_6"
+	},
+	{
+	  "x": 139,
+	  "y": 5,
+	  "tile_name": "banaueRT2_7"
+	},
+	{
+	  "x": 140,
+	  "y": 5,
+	  "tile_name": "banaueRT2_8"
+	},
+	{
+	  "x": 141,
+	  "y": 5,
+	  "tile_name": "banaueRT2_9"
+	},
+	{
+	  "x": 148,
+	  "y": 5,
+	  "tile_name": "banaueRT2_0"
+	},
+	{
+	  "x": 149,
+	  "y": 5,
+	  "tile_name": "banaueRT2_1"
+	},
+	{
+	  "x": 150,
+	  "y": 5,
+	  "tile_name": "banaueRT2_2"
+	},
+	{
+	  "x": 151,
+	  "y": 5,
+	  "tile_name": "banaueRT2_3"
+	},
+	{
+	  "x": 152,
+	  "y": 5,
+	  "tile_name": "banaueRT2_4"
+	},
+	{
+	  "x": 153,
+	  "y": 5,
+	  "tile_name": "banaueRT2_5"
+	},
+	{
+	  "x": 154,
+	  "y": 5,
+	  "tile_name": "banaueRT2_6"
+	},
+	{
+	  "x": 155,
+	  "y": 5,
+	  "tile_name": "banaueRT2_7"
+	},
+	{
+	  "x": 156,
+	  "y": 5,
+	  "tile_name": "banaueRT2_8"
+	},
+	{
+	  "x": 157,
+	  "y": 5,
+	  "tile_name": "banaueRT2_9"
+	},
+	{
+	  "x": -16,
+	  "y": 4,
+	  "tile_name": "banaueRT_58"
+	},
+	{
+	  "x": -15,
+	  "y": 4,
+	  "tile_name": "banaueRT_59"
+	},
+	{
+	  "x": -14,
+	  "y": 4,
+	  "tile_name": "banaueRT_60"
+	},
+	{
+	  "x": -13,
+	  "y": 4,
+	  "tile_name": "banaueRT_61"
+	},
+	{
+	  "x": -12,
+	  "y": 4,
+	  "tile_name": "banaueRT_62"
+	},
+	{
+	  "x": -11,
+	  "y": 4,
+	  "tile_name": "banaueRT_63"
+	},
+	{
+	  "x": -10,
+	  "y": 4,
+	  "tile_name": "banaueRT_64"
+	},
+	{
+	  "x": -9,
+	  "y": 4,
+	  "tile_name": "banaueRT_65"
+	},
+	{
+	  "x": -8,
+	  "y": 4,
+	  "tile_name": "banaueRT_66"
+	},
+	{
+	  "x": -7,
+	  "y": 4,
+	  "tile_name": "banaueRT_67"
+	},
+	{
+	  "x": -6,
+	  "y": 4,
+	  "tile_name": "banaueRT_68"
+	},
+	{
+	  "x": -5,
+	  "y": 4,
+	  "tile_name": "banaueRT_69"
+	},
+	{
+	  "x": -4,
+	  "y": 4,
+	  "tile_name": "banaueRT_70"
+	},
+	{
+	  "x": 5,
+	  "y": 4,
+	  "tile_name": "banaueRT2_0"
+	},
+	{
+	  "x": 6,
+	  "y": 4,
+	  "tile_name": "banaueRT2_1"
+	},
+	{
+	  "x": 7,
+	  "y": 4,
+	  "tile_name": "banaueRT2_2"
+	},
+	{
+	  "x": 8,
+	  "y": 4,
+	  "tile_name": "banaueRT2_3"
+	},
+	{
+	  "x": 9,
+	  "y": 4,
+	  "tile_name": "banaueRT2_4"
+	},
+	{
+	  "x": 10,
+	  "y": 4,
+	  "tile_name": "banaueRT2_5"
+	},
+	{
+	  "x": 11,
+	  "y": 4,
+	  "tile_name": "banaueRT2_6"
+	},
+	{
+	  "x": 12,
+	  "y": 4,
+	  "tile_name": "banaueRT2_7"
+	},
+	{
+	  "x": 13,
+	  "y": 4,
+	  "tile_name": "banaueRT2_8"
+	},
+	{
+	  "x": 14,
+	  "y": 4,
+	  "tile_name": "banaueRT2_9"
+	},
+	{
+	  "x": 22,
+	  "y": 4,
+	  "tile_name": "banaueRT_0"
+	},
+	{
+	  "x": 23,
+	  "y": 4,
+	  "tile_name": "banaueRT_1"
+	},
+	{
+	  "x": 24,
+	  "y": 4,
+	  "tile_name": "banaueRT_2"
+	},
+	{
+	  "x": 25,
+	  "y": 4,
+	  "tile_name": "banaueRT_3"
+	},
+	{
+	  "x": 26,
+	  "y": 4,
+	  "tile_name": "banaueRT_4"
+	},
+	{
+	  "x": 27,
+	  "y": 4,
+	  "tile_name": "banaueRT_5"
+	},
+	{
+	  "x": 28,
+	  "y": 4,
+	  "tile_name": "banaueRT_6"
+	},
+	{
+	  "x": 29,
+	  "y": 4,
+	  "tile_name": "banaueRT_7"
+	},
+	{
+	  "x": 30,
+	  "y": 4,
+	  "tile_name": "banaueRT_8"
+	},
+	{
+	  "x": 31,
+	  "y": 4,
+	  "tile_name": "banaueRT_9"
+	},
+	{
+	  "x": 32,
+	  "y": 4,
+	  "tile_name": "banaueRT_10"
+	},
+	{
+	  "x": -17,
+	  "y": 3,
+	  "tile_name": "banaueRT_42"
+	},
+	{
+	  "x": -16,
+	  "y": 3,
+	  "tile_name": "banaueRT_43"
+	},
+	{
+	  "x": -15,
+	  "y": 3,
+	  "tile_name": "banaueRT_44"
+	},
+	{
+	  "x": -14,
+	  "y": 3,
+	  "tile_name": "banaueRT_45"
+	},
+	{
+	  "x": -13,
+	  "y": 3,
+	  "tile_name": "banaueRT_46"
+	},
+	{
+	  "x": -12,
+	  "y": 3,
+	  "tile_name": "banaueRT_47"
+	},
+	{
+	  "x": -11,
+	  "y": 3,
+	  "tile_name": "banaueRT_48"
+	},
+	{
+	  "x": -10,
+	  "y": 3,
+	  "tile_name": "banaueRT_49"
+	},
+	{
+	  "x": -9,
+	  "y": 3,
+	  "tile_name": "banaueRT_50"
+	},
+	{
+	  "x": -8,
+	  "y": 3,
+	  "tile_name": "banaueRT_51"
+	},
+	{
+	  "x": -7,
+	  "y": 3,
+	  "tile_name": "banaueRT_52"
+	},
+	{
+	  "x": -6,
+	  "y": 3,
+	  "tile_name": "banaueRT_53"
+	},
+	{
+	  "x": -5,
+	  "y": 3,
+	  "tile_name": "banaueRT_54"
+	},
+	{
+	  "x": -4,
+	  "y": 3,
+	  "tile_name": "banaueRT_55"
+	},
+	{
+	  "x": -3,
+	  "y": 3,
+	  "tile_name": "banaueRT_56"
+	},
+	{
+	  "x": -2,
+	  "y": 3,
+	  "tile_name": "banaueRT_57"
+	},
+	{
+	  "x": -17,
+	  "y": 2,
+	  "tile_name": "banaueRT_26"
+	},
+	{
+	  "x": -16,
+	  "y": 2,
+	  "tile_name": "banaueRT_27"
+	},
+	{
+	  "x": -15,
+	  "y": 2,
+	  "tile_name": "banaueRT_28"
+	},
+	{
+	  "x": -14,
+	  "y": 2,
+	  "tile_name": "banaueRT_29"
+	},
+	{
+	  "x": -13,
+	  "y": 2,
+	  "tile_name": "banaueRT_30"
+	},
+	{
+	  "x": -12,
+	  "y": 2,
+	  "tile_name": "banaueRT_31"
+	},
+	{
+	  "x": -11,
+	  "y": 2,
+	  "tile_name": "banaueRT_32"
+	},
+	{
+	  "x": -10,
+	  "y": 2,
+	  "tile_name": "banaueRT_33"
+	},
+	{
+	  "x": -9,
+	  "y": 2,
+	  "tile_name": "banaueRT_34"
+	},
+	{
+	  "x": -8,
+	  "y": 2,
+	  "tile_name": "banaueRT_35"
+	},
+	{
+	  "x": -7,
+	  "y": 2,
+	  "tile_name": "banaueRT_36"
+	},
+	{
+	  "x": -6,
+	  "y": 2,
+	  "tile_name": "banaueRT_37"
+	},
+	{
+	  "x": -5,
+	  "y": 2,
+	  "tile_name": "banaueRT_38"
+	},
+	{
+	  "x": -4,
+	  "y": 2,
+	  "tile_name": "banaueRT_39"
+	},
+	{
+	  "x": -3,
+	  "y": 2,
+	  "tile_name": "banaueRT_40"
+	},
+	{
+	  "x": -2,
+	  "y": 2,
+	  "tile_name": "banaueRT_41"
+	},
+	{
+	  "x": -17,
+	  "y": 1,
+	  "tile_name": "banaueRT_11"
+	},
+	{
+	  "x": -16,
+	  "y": 1,
+	  "tile_name": "banaueRT_12"
+	},
+	{
+	  "x": -15,
+	  "y": 1,
+	  "tile_name": "banaueRT_13"
+	},
+	{
+	  "x": -14,
+	  "y": 1,
+	  "tile_name": "banaueRT_14"
+	},
+	{
+	  "x": -13,
+	  "y": 1,
+	  "tile_name": "banaueRT_15"
+	},
+	{
+	  "x": -12,
+	  "y": 1,
+	  "tile_name": "banaueRT_16"
+	},
+	{
+	  "x": -11,
+	  "y": 1,
+	  "tile_name": "banaueRT_17"
+	},
+	{
+	  "x": -10,
+	  "y": 1,
+	  "tile_name": "banaueRT_18"
+	},
+	{
+	  "x": -9,
+	  "y": 1,
+	  "tile_name": "banaueRT_19"
+	},
+	{
+	  "x": -8,
+	  "y": 1,
+	  "tile_name": "banaueRT_20"
+	},
+	{
+	  "x": -7,
+	  "y": 1,
+	  "tile_name": "banaueRT_21"
+	},
+	{
+	  "x": -6,
+	  "y": 1,
+	  "tile_name": "banaueRT_22"
+	},
+	{
+	  "x": -5,
+	  "y": 1,
+	  "tile_name": "banaueRT_23"
+	},
+	{
+	  "x": -4,
+	  "y": 1,
+	  "tile_name": "banaueRT_24"
+	},
+	{
+	  "x": -3,
+	  "y": 1,
+	  "tile_name": "banaueRT_25"
+	},
+	{
+	  "x": -14,
+	  "y": 0,
+	  "tile_name": "banaueRT_0"
+	},
+	{
+	  "x": -13,
+	  "y": 0,
+	  "tile_name": "banaueRT_1"
+	},
+	{
+	  "x": -12,
+	  "y": 0,
+	  "tile_name": "banaueRT_2"
+	},
+	{
+	  "x": -11,
+	  "y": 0,
+	  "tile_name": "banaueRT_3"
+	},
+	{
+	  "x": -10,
+	  "y": 0,
+	  "tile_name": "banaueRT_4"
+	},
+	{
+	  "x": -9,
+	  "y": 0,
+	  "tile_name": "banaueRT_5"
+	},
+	{
+	  "x": -8,
+	  "y": 0,
+	  "tile_name": "banaueRT_6"
+	},
+	{
+	  "x": -7,
+	  "y": 0,
+	  "tile_name": "banaueRT_7"
+	},
+	{
+	  "x": -6,
+	  "y": 0,
+	  "tile_name": "banaueRT_8"
+	},
+	{
+	  "x": -5,
+	  "y": 0,
+	  "tile_name": "banaueRT_9"
+	},
+	{
+	  "x": -4,
+	  "y": 0,
+	  "tile_name": "banaueRT_10"
+	}
+  ]
+}

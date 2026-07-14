@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DBossIdleState" format=3 uid="uid://c07nrbor7nus2"]
+
+[ext_resource type="Script" uid="uid://14iychskvil0" path="res://scripts/godot_port/boss/data/d_boss_idle_state.gd" id="1_ph1uh"]
+
+[resource]
+script = ExtResource("1_ph1uh")
+metadata/_custom_type_script = "uid://14iychskvil0"

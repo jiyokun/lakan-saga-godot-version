@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DEnemyPlayerDetectedState" format=3 uid="uid://cs7sh73hy5gy4"]
+
+[ext_resource type="Script" uid="uid://0nqu5bojom5f" path="res://scripts/godot_port/enemies/data/d_enemy_player_detected_state.gd" id="1_bkoe2"]
+
+[resource]
+script = ExtResource("1_bkoe2")
+metadata/_custom_type_script = "uid://0nqu5bojom5f"

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DEnemyChargeState" format=3 uid="uid://dbew8usrtjrh3"]
+
+[ext_resource type="Script" uid="uid://c1ildn6qik5eq" path="res://scripts/godot_port/enemies/data/d_enemy_charge_state.gd" id="1_o08h7"]
+
+[resource]
+script = ExtResource("1_o08h7")
+metadata/_custom_type_script = "uid://c1ildn6qik5eq"

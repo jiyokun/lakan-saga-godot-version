@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#0a0a1a"/>
+  <polygon points="64,20 100,90 28,90" fill="#2244aa" opacity="0.8"/>
+  <polygon points="64,108 28,38 100,38" fill="#6644aa" opacity="0.6"/>
+  <text x="64" y="68" font-size="14" fill="#ccccff" text-anchor="middle" font-family="monospace">REFLEXION</text>
+</svg>

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DBossMoveState" format=3 uid="uid://blokkfspro8cc"]
+
+[ext_resource type="Script" uid="uid://cjqu02pw8ftqm" path="res://scripts/godot_port/boss/data/d_boss_move_state.gd" id="1_ep5hj"]
+
+[resource]
+script = ExtResource("1_ep5hj")
+movement_speed = 300.0
+metadata/_custom_type_script = "uid://cjqu02pw8ftqm"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DPlayerData" format=3 uid="uid://bwy55bcqrvud1"]
+
+[ext_resource type="Script" uid="uid://chvyjb6ucw46w" path="res://scripts/player_data/d_player_data.gd" id="1_ly55r"]
+
+[resource]
+script = ExtResource("1_ly55r")
+jump_velocity = -700.0
+fall_gravity = 2200.0
+metadata/_custom_type_script = "uid://chvyjb6ucw46w"

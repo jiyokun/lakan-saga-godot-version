@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dgsy60huuii1"]
+
+[ext_resource type="Script" uid="uid://brlp3mwpn2kip" path="res://scripts/spike_hazard.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://f4adhgtxrq7w" path="res://images/textures/spikes.png" id="2_ncxi0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w3f2j"]
+size = Vector2(20, 19.391697)
+
+[node name="SpikeHazard" type="Area2D" unique_id=1730611417]
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1115235258]
+texture = ExtResource("2_ncxi0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=138842451]
+position = Vector2(-1.1324799e-07, 1.295406)
+rotation = -3.1415925
+scale = Vector2(3.2311206, 4.259081)
+shape = SubResource("RectangleShape2D_w3f2j")

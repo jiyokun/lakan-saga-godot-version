@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="DEnemyMeleeAttackState" format=3 uid="uid://415mbekpnlb7"]
+
+[ext_resource type="Script" uid="uid://cukn0qgvmtp1y" path="res://scripts/godot_port/enemies/data/d_enemy_melee_attack_state.gd" id="1_1qe6d"]
+
+[resource]
+script = ExtResource("1_1qe6d")
+metadata/_custom_type_script = "uid://cukn0qgvmtp1y"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DEnemyRangedAttackState" format=3 uid="uid://bxvbxuhv4yo1m"]
+
+[ext_resource type="Script" uid="uid://bsr8uwiynlm4" path="res://scripts/godot_port/enemies/data/d_enemy_ranged_attack_state.gd" id="1_l3ody"]
+[ext_resource type="PackedScene" uid="uid://c314mmkjyypa3" path="res://scenes/homing_projectile.tscn" id="1_m6wkx"]
+
+[resource]
+script = ExtResource("1_l3ody")
+projectile_scene = ExtResource("1_m6wkx")
+metadata/_custom_type_script = "uid://bsr8uwiynlm4"

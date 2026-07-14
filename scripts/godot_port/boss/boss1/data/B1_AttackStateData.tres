@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DBossAttackState" format=3 uid="uid://s6gp16dvgpp4"]
+
+[ext_resource type="PackedScene" uid="uid://c314mmkjyypa3" path="res://scenes/homing_projectile.tscn" id="1_23web"]
+[ext_resource type="Script" uid="uid://cy1eaj1j0hf8t" path="res://scripts/godot_port/boss/data/d_boss_attack_state.gd" id="1_wtiif"]
+
+[resource]
+script = ExtResource("1_wtiif")
+projectile_scene = ExtResource("1_23web")
+metadata/_custom_type_script = "uid://cy1eaj1j0hf8t"

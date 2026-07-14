@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DEnemyEntity" format=3 uid="uid://cbhi8rsfvjbd2"]
+
+[ext_resource type="Script" uid="uid://bjndua5p7lc6t" path="res://scripts/godot_port/enemies/data/d_enemy_entity.gd" id="1_d2kwn"]
+
+[resource]
+script = ExtResource("1_d2kwn")
+min_agro_distance = 350.0
+max_agro_distance = 400.0
+metadata/_custom_type_script = "uid://bjndua5p7lc6t"
